@@ -1,0 +1,2999 @@
+[
+  {
+    "id": "stoicism",
+    "slug": "stoicism",
+    "title": "Stoicism",
+    "type": "philosophy",
+    "hook": "WHAT IF YOU COULD CONTROL YOUR REACTION, BUT NOT THE EVENT?",
+    "short_description": "A philosophy built around mastering your response to life rather than controlling life itself.",
+    "detailed_description": "Stoicism asserts that true freedom and peace of mind (ataraxia) come from distinguishing between what is within our power (our thoughts, decisions, virtues) and what is not (external events, other people, reputation, death). By aligning with reason and accepting fate, one becomes unshakable in adversity.",
+    "origin_context": "Founded in Athens by Zeno of Citium around 300 BC, and later flourished in Ancient Rome through emperors, statesmen, and freed slaves.",
+    "core_principles": [
+      "The Dichotomy of Control: Focus solely on internal actions, let go of external outcomes.",
+      "Virtue is the Sole Good: Wisdom, Courage, Justice, and Temperance are sufficient for flourishing.",
+      "Amor Fati: Love fate and embrace every obstacle as fuel for virtue.",
+      "Memento Mori: Keep your mortality in mind to stay humble and present."
+    ],
+    "everyday_example": "When you get stuck in a massive traffic jam before an important meeting, getting furious changes nothing about the road. The Stoic takes a breath, accepts the delay, and uses the time to listen to an audiobook or mentally prepare.",
+    "background_style": "stoic_stone",
+    "key_people": [
+      {
+        "name": "Marcus Aurelius",
+        "role": "Roman Emperor & Philosopher",
+        "era": "121-180 AD",
+        "quote": "You have power over your mind - not outside events. Realize this, and you will find strength."
+      },
+      {
+        "name": "Epictetus",
+        "role": "Greek Stoic & Former Slave",
+        "era": "50-135 AD",
+        "quote": "It is not what happens to you, but how you react to it that matters."
+      },
+      {
+        "name": "Seneca",
+        "role": "Roman Statesman & Essayist",
+        "era": "4 BC-65 AD",
+        "quote": "We suffer more often in imagination than in reality."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "dichotomy-of-control",
+        "title": "Dichotomy of Control",
+        "type": "concept",
+        "reason": "The foundational mental model of Stoic practice"
+      },
+      {
+        "id": "marcus-aurelius",
+        "title": "Marcus Aurelius",
+        "type": "philosopher",
+        "reason": "The emperor who practiced Stoicism while leading Rome"
+      },
+      {
+        "id": "amor-fati",
+        "title": "Amor Fati",
+        "type": "concept",
+        "reason": "The Stoic attitude of embracing and loving one's fate"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "epicureanism",
+        "title": "Epicureanism",
+        "type": "philosophy",
+        "reason": "While Stoics endure public duty and fate, Epicureans withdraw to peaceful gardens and prioritize the elimination of physical/mental pain."
+      },
+      {
+        "id": "hedonism",
+        "title": "Hedonism",
+        "type": "philosophy",
+        "reason": "Hedonism seeks maximizing immediate pleasure, whereas Stoicism insists pleasure is indifferent and virtue is the only good."
+      }
+    ],
+    "reading_depth": {
+      "quick_intro_word_count": 210,
+      "deep_dive_word_count": 1450,
+      "reading_time_minutes": 6
+    },
+    "section_what_is_this": {
+      "summary": "Stoicism is an ancient Greek and Roman philosophical tradition that places virtue and rational judgment at the center of a flourishing human life.",
+      "central_question": "How can we live well when we cannot control everything that happens to us?",
+      "main_argument": "True flourishing (eudaimonia) and tranquility (ataraxia) depend exclusively on the quality of our character and judgments, not on external circumstances beyond our command.",
+      "how_it_works": "Stoics separate the world into two domains: things within our control (our judgments, intentions, desires, impulses, and virtues) and things outside our control (external events, other people's actions, reputation, health, and mortality). By anchoring self-worth and desires solely in our own virtuous choices, we become immune to external misfortune.",
+      "introductory_example": "Imagine preparing exhaustively for an important job interview, but the company hires the CEO's nephew instead. You cannot control their nepotism. A Stoic recognizes this distinction, refuses to judge themselves as a failure, extracts the learning, and moves forward with dignity intact.",
+      "importance": "Stoicism bridges theoretical ethics and practical psychological resilience. It provided the intellectual foundation for modern Cognitive Behavioral Therapy (CBT) and rational emotive therapy.",
+      "misconceptions": [
+        "Emotional suppression: Stoicism is not about repressing or hiding feelings; it is about examining the judgments that cause destructive passions.",
+        "Robotic apathy: Stoics are not indifferent to others; they actively practice cosmopolitanism and public duty.",
+        "Fatalistic passivity: Recognizing what you cannot control does not mean refusing to take action to change preventable injustice."
+      ],
+      "questions_to_consider": [
+        "How much of your daily mental energy is consumed by events, people, or outcomes you cannot actually guarantee?",
+        "If external fortune took away your current social status or possessions tomorrow, what internal character traits would remain unshaken?"
+      ]
+    },
+    "section_origin_context": {
+      "summary": "Stoicism emerged in Athens around 300 BCE and evolved over half a millennium into a dominant philosophical system across the Hellenistic world and Roman Empire.",
+      "era_and_location": "Early 3rd Century BCE, Athens, Greece -> 1st-2nd Century CE, Rome",
+      "historical_circumstances": "Following the conquests of Alexander the Great and the disintegration of classical Greek city-states, individuals felt vulnerable and powerless against massive geopolitical shifts, sparking intense demand for personal philosophies of inner resilience.",
+      "motivating_problem": "How can an individual achieve unshakable peace of mind and live an ethical life in an unstable, unpredictable, and often hostile world?",
+      "earlier_influences": [
+        "Socrates: The doctrine that virtue is knowledge and that a good person cannot be harmed by an inferior one.",
+        "Cynicism: Diogenes' radical rejection of external luxury, wealth, and conventional social status in favor of moral self-sufficiency.",
+        "Heraclitus: The cosmological concept of the Logos, an interconnected, rational principle animating the cosmos."
+      ],
+      "evolution_and_development": "Early Stoa (Zeno, Cleanthes, Chrysippus) focused on comprehensive logic, physics, and cosmological theory. Middle Stoa (Panaetius, Posidonius) softened strict doctrines for broader Hellenistic culture. Late Roman Stoa (Seneca, Musonius Rufus, Epictetus, Marcus Aurelius) stripped away scholastic logic and concentrated almost exclusively on daily moral psychology, adversity, and civic duty.",
+      "historical_legacy": "Heavily shaped Christian monastic ethics, modern cognitive psychotherapy (Albert Ellis and Aaron Beck), and existentialist themes of personal responsibility."
+    },
+    "section_core_principles": [
+      {
+        "name": "Virtue as the Sole Good",
+        "explanation": "Wisdom, Courage, Justice, and Moderation are the only things that possess inherent value and are sufficient for human flourishing.",
+        "why_it_matters": "Shifts evaluation from worldly outcomes to the integrity of one's choices.",
+        "reasoning": "External goods like wealth, fame, or physical health can be lost through bad luck and can be used for evil; only virtue is unassailable and universally good.",
+        "example": "A person who loses their job for refusing to participate in corporate fraud retains their moral flourishing, while the wealthy fraudster suffers true self-inflicted spiritual harm.",
+        "counter_case": "The Aristotelian objection: Can a genuinely virtuous person truly flourish if subjected to horrific torture or the tragedy of losing all their children?",
+        "common_misunderstanding": "Thinking Stoics reject wealth or health entirely; Stoics classify them as \"preferred indifferents\" (proegmena)—pleasant to have, but unnecessary for happiness.",
+        "relation_to_other_principles": "Acts as the moral rudder for applying the Dichotomy of Control."
+      },
+      {
+        "name": "The Dichotomy of Control",
+        "explanation": "A fundamental distinction between what depends on us (our thoughts, impulses, desires) and what does not (external outcomes, other people's opinions, fate).",
+        "why_it_matters": "Prevents frustration over events we cannot command and focuses effort where it actually makes a difference.",
+        "reasoning": "Suffering occurs when we attach our well-being to things governed by chance or external wills.",
+        "example": "An archer can train rigorously, align their aim, and release the arrow cleanly (what depends on them); once released, a gust of wind or the target's movement is outside their power. The Stoic takes pride in the shot, not the prize.",
+        "counter_case": "The boundary problem: In modern psychology, subconscious biases, biochemical depression, and systemic social conditions show our internal state is not always completely under voluntary control.",
+        "common_misunderstanding": "Mistaking acceptance of limits for resignation; Stoics make maximal effort while detaching from guaranteed outcomes.",
+        "relation_to_other_principles": "Operationalizes virtue in every minute of daily life."
+      },
+      {
+        "name": "Cognitive Theory of Emotion",
+        "explanation": "We are disturbed not by things that happen, but by the opinions and judgments we form about those things.",
+        "why_it_matters": "Empowers individuals to question automatic emotional reactions rather than being ruled by them.",
+        "reasoning": "Passions (pathe) are not irrational demons, but false cognitive judgments that an indifferent external event represents a catastrophe or supreme triumph.",
+        "example": "A sudden flight cancellation has no intrinsic hostility; only your interpretation (\"my vacation is ruined, the universe is against me\") generates rage.",
+        "counter_case": "Proto-passions (propatheia): involuntary physiological shock responses (gasping, flinching, pounding heart) that cannot be immediately reasoned away.",
+        "common_misunderstanding": "Believing Stoicism requires eliminating all emotion; Stoics celebrate joy (chara), caution (eulabeia), and goodwill (boulesis), while dissolving destructive passions.",
+        "relation_to_other_principles": "Provides the psychological mechanism for living according to reason."
+      },
+      {
+        "name": "Cosmopolitanism and Living According to Nature",
+        "explanation": "Living in alignment with human reason and recognizing all human beings as equal citizens of a shared global city (cosmopolis).",
+        "why_it_matters": "Prevents Stoicism from degenerating into selfish isolation or callous detachment.",
+        "reasoning": "Nature endowed humans with two distinctive faculties: rational thought and social sociability. To live according to nature is to use reason in service of community.",
+        "example": "Marcus Aurelius, despite ruling the world's largest empire, constantly reminded himself that his subjects were limbs of the same body, bound together by a shared spark of reason.",
+        "counter_case": "The metaphysical dispute: Modern secular thinkers reject the ancient Stoic claim that nature has a conscious, providential, benevolent design.",
+        "common_misunderstanding": "Assuming \"living according to nature\" means primitive survivalism or giving in to primal impulses.",
+        "relation_to_other_principles": "Provides the ethical motivation for justice and civic responsibility."
+      }
+    ],
+    "section_key_thinkers": [
+      {
+        "name": "Zeno of Citium",
+        "link_id": "stoicism",
+        "era": "c. 334-262 BCE",
+        "role": "Founder of the Stoic School",
+        "biographical_context": "A Phoenician merchant who survived a catastrophic shipwreck near Athens, walked into a bookseller, read Socrates, and began studying philosophy under the Cynics.",
+        "specific_contribution": "Established the school around 300 BCE at the Stoa Poikile (Painted Porch) in Athens, giving the movement its name.",
+        "major_works_or_arguments": "Republic (early utopian work advocating a society based on universal reason rather than legal coercion).",
+        "distinct_perspective": "Combined Cynic moral rigor with dialectical logic and Heraclitean cosmology.",
+        "quote": "Happiness is a good flow of life."
+      },
+      {
+        "name": "Chrysippus of Soli",
+        "link_id": "stoicism",
+        "era": "c. 279-206 BCE",
+        "role": "Systematizer of Stoic Logic and Ethics",
+        "biographical_context": "A legendary long-distance runner who turned to philosophy and wrote over 700 treatises, consolidating early Stoicism against skeptical critics.",
+        "specific_contribution": "Created propositional logic and formulated the definitive arguments that saved Stoicism from rival philosophical schools.",
+        "major_works_or_arguments": "Formulated the definitive doctrine on moral determinism and compatibilism (the rolling cylinder analogy).",
+        "distinct_perspective": "More intellectualist and rigorous than Zeno, insisting that passions are direct errors in judgment.",
+        "quote": "If Chrysippus had not existed, the Stoa would not have existed."
+      },
+      {
+        "name": "Lucius Annaeus Seneca",
+        "link_id": "stoicism",
+        "era": "c. 4 BCE-65 CE",
+        "role": "Roman Statesman, Dramatist & Essayist",
+        "biographical_context": "A brilliant rhetorician who served as advisor to Emperor Nero before being forced by the tyrant to commit suicide.",
+        "specific_contribution": "Brought Stoicism alive through vivid, introspective moral essays and letters on anger, grief, time management, and wealth.",
+        "major_works_or_arguments": "Letters from a Stoic (Epistulae Morales ad Lucilium), On the Shortness of Life, On Anger.",
+        "distinct_perspective": "Deeply aware of human fragility, self-delusion, and the difficulty of living up to strict philosophical ideals.",
+        "quote": "We suffer more often in imagination than in reality."
+      },
+      {
+        "name": "Epictetus",
+        "link_id": "stoicism",
+        "era": "c. 50-135 CE",
+        "role": "Freed Slave & Master Teacher",
+        "biographical_context": "Born into slavery in Roman Asia Minor, suffered a crippled leg from an abusive master, was later freed, and founded an influential philosophical academy in Greece.",
+        "specific_contribution": "Distilled the Dichotomy of Control into an urgent, uncompromising curriculum for personal freedom.",
+        "major_works_or_arguments": "Discourses and the Handbook (Enchiridion), transcribed by his devoted student Arrian.",
+        "distinct_perspective": "Fiercely practical, direct, and unsparing; emphasized that philosophical study is useless if it does not cure human distress.",
+        "quote": "Freedom is the only worthy goal in life. It is won by disregarding things that lie beyond our control."
+      },
+      {
+        "name": "Marcus Aurelius",
+        "link_id": "marcus-aurelius",
+        "era": "121-180 CE",
+        "role": "Roman Emperor & Philosopher",
+        "biographical_context": "The most powerful man in the Western world, who governed during a devastating plague, economic crises, and grueling frontier warfare.",
+        "specific_contribution": "Demonstrated how Stoic principles operate in the crucible of immense supreme political power and personal grief.",
+        "major_works_or_arguments": "Meditations (his private, unpublishable personal journal written in military tents on the Danube frontier).",
+        "distinct_perspective": "Deeply humble, introspective, and focused on duty, mortality, and resisting the corrupting influence of absolute power.",
+        "quote": "You have power over your mind - not outside events. Realize this, and you will find strength."
+      }
+    ],
+    "section_everyday_life": {
+      "summary": "Stoicism is designed not for academic lecture halls, but for high-stress decision-making, workplace friction, and personal loss.",
+      "scenarios": [
+        {
+          "title": "Receiving Harsh Workplace Criticism",
+          "context": "During an all-hands presentation, a peer aggressively criticizes your initiative in front of executives.",
+          "application_steps": [
+            "Separate the external event from your internal interpretation: The peer spoke words (fact); feeling humiliated is your interpretation.",
+            "Filter for truth: Ask objectively, \"Does their criticism contain any valid flaw I can fix to improve the work?\" If yes, thank them for the insight.",
+            "Recognize what is outside your control: You cannot control the colleague's jealousy, malice, or lack of tact. Their behavior reflects their character, not yours.",
+            "Respond with virtue: Refuse to lash back in anger. Deliver a calm, factual, and dignified clarification."
+          ],
+          "reflection": "By disarming the ego, you turn a hostile attack into an opportunity to demonstrate superior poise and professionalism."
+        },
+        {
+          "title": "Facing an Uncertain High-Stakes Result",
+          "context": "You took a critical professional certification exam or medical test, and must wait two weeks for the outcome.",
+          "application_steps": [
+            "Acknowledge completed agency: The preparation and testing phase is finished. The papers are submitted. Effort is done.",
+            "Notice the cognitive trap: Spending 14 days worrying changes zero percentages on the exam paper, but burns vital health and joy right now.",
+            "Practice Amor Fati: Decide in advance that whatever the result, you possess the character and resilience to turn the outcome into fuel for virtue."
+          ],
+          "reflection": "Peace does not require a guaranteed victory; peace comes from knowing you will handle whatever arrives."
+        }
+      ],
+      "common_mistakes": [
+        "Using Stoicism as an excuse for emotional numbness and avoiding intimacy.",
+        "Lecturing others to \"be stoic\" when they are experiencing genuine grief or trauma.",
+        "Equating Stoic acceptance with tolerating domestic abuse, political tyranny, or preventable injustice."
+      ],
+      "limitations": "Stoicism does not substitute for clinical mental health therapy in cases of severe chemical imbalance or trauma. Furthermore, in situations where collective outrage is necessary to overthrow systemic oppression, extreme individual emotional detachment can inadvertently foster political acquiescence."
+    },
+    "section_critical_perspectives": {
+      "proponent_arguments": "Proponents argue Stoicism provides the most robust, self-reliant ethical framework in human history—insulating individuals from anxiety, material addiction, and social pressure.",
+      "critic_arguments": "Friedrich Nietzsche attacked Stoicism as life-denying, arguing that attempting to extinguish passion and accept all fate sterilizes human creativity and greatness. Modern feminists critique classical Stoicism for celebrating stereotypically hyper-rational traits and downplaying relational empathy.",
+      "limitations_and_objections": [
+        "The \"Stone Man\" critique: If external goods and relationships are merely \"indifferent\", does Stoicism risk coldness toward those we love?",
+        "Cosmic teleology: Stoicism originally depended on belief in a providential Logos; can it truly stand without that ancient cosmological foundation?"
+      ],
+      "response_to_objections": "Stoics respond that love and grief are natural (Marcus wept for his children and Seneca comforted friends), but love should be grounded in virtue rather than codependent possession. Modern Stoics (like Massimo Pigliucci) demonstrate that the ethics stand completely on secular evolutionary psychology without requiring ancient cosmic theology.",
+      "unresolved_debates": "The ongoing debate between \"Traditional Stoics\" (who insist cosmic providential belief is indispensable) and \"Modern Stoics\" (who treat Stoicism as a purely secular psychological framework)."
+    },
+    "section_connected_ideas": [
+      {
+        "id": "epicureanism",
+        "title": "Epicureanism",
+        "type": "philosophy",
+        "relationship_type": "Contrasting Sister School",
+        "explanation": "Both schools sought tranquility (ataraxia) in Hellenistic Greece. But while Stoics insisted virtue is the sole good and public duty must be embraced, Epicureans identified tranquility with the absence of pain and advised withdrawing from stressful politics into peaceful friendships."
+      },
+      {
+        "id": "existentialism",
+        "title": "Existentialism",
+        "type": "philosophy",
+        "relationship_type": "Modern Successor in Agency",
+        "explanation": "Both confront a world where external guarantees do not exist and individuals must forge their own meaning. But whereas Stoics believe in an objective rational human nature, Existentialists insist existence precedes essence—you have no pre-set nature to fulfill."
+      },
+      {
+        "id": "amor-fati",
+        "title": "Amor Fati",
+        "type": "concept",
+        "relationship_type": "Core Mindset",
+        "explanation": "Nietzsche popularized the term, but the underlying attitude originates with Epictetus: do not merely tolerate what happens, but enthusiastically embrace every obstacle as fuel for virtue."
+      },
+      {
+        "id": "dichotomy-of-control",
+        "title": "Dichotomy of Control",
+        "type": "concept",
+        "relationship_type": "Foundational Mental Model",
+        "explanation": "The operational engine of Stoic thought. Can be explored as its own distinct mental model with applications in decision theory and stress reduction."
+      },
+      {
+        "id": "marcus-aurelius",
+        "title": "Marcus Aurelius",
+        "type": "philosopher",
+        "relationship_type": "Exemplar Thinker",
+        "explanation": "Explore the life, intimate meditations, and practical challenges of the Roman emperor who applied Stoic principles from the throne of the empire."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "existentialism",
+    "slug": "existentialism",
+    "title": "Existentialism",
+    "type": "philosophy",
+    "hook": "WHAT IF THERE IS NO PRE-MADE PURPOSE WAITING FOR YOU?",
+    "short_description": "The belief that existence precedes essence: you are born first, and you must define your own meaning through choices.",
+    "detailed_description": "Existentialism argues that humans are not born with a predetermined blueprint, destiny, or nature. We exist first in a world without inherent meaning, and through our authentic choices and actions, we forge our identity. This freedom brings immense anxiety (angst), but also absolute responsibility.",
+    "origin_context": "Developed in 19th and 20th century Europe, gaining worldwide momentum in post-WWII Paris through literature, plays, and philosophy.",
+    "core_principles": [
+      "Existence Precedes Essence: You are what you make of yourself through deliberate action.",
+      "Radical Freedom: You are entirely condemned to be free; refusing to choose is still a choice.",
+      "Bad Faith (Mauvaise Foi): Living dishonestly by pretending you had no choice is living inauthentically.",
+      "Angst & Dread: The dizzying feeling that accompanies the realization of endless possibilities."
+    ],
+    "everyday_example": "Instead of staying in a miserable corporate career just because \"that is what society or parents expected,\" the existentialist recognizes that staying is an active choice, takes responsibility, and dares to carve out their authentic vocation.",
+    "background_style": "existential_shadow",
+    "key_people": [
+      {
+        "name": "Jean-Paul Sartre",
+        "role": "French Philosopher & Novelist",
+        "era": "1905-1980",
+        "quote": "Man is condemned to be free; because once thrown into the world, he is responsible for everything he does."
+      },
+      {
+        "name": "Simone de Beauvoir",
+        "role": "French Philosopher & Feminist Theorist",
+        "era": "1908-1986",
+        "quote": "Change your life today. Don't gamble on the future, act now, without delay."
+      },
+      {
+        "name": "Friedrich Nietzsche",
+        "role": "German Cultural Critic",
+        "era": "1844-1900",
+        "quote": "He who has a why to live can bear almost any how."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "absurdism",
+        "title": "Absurdism",
+        "type": "philosophy",
+        "reason": "A direct sister philosophy addressing the clash between human yearning and a silent universe"
+      },
+      {
+        "id": "friedrich-nietzsche",
+        "title": "Friedrich Nietzsche",
+        "type": "philosopher",
+        "reason": "Precursor thinker who proclaimed the self-creation of values"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "determinism",
+        "title": "Determinism",
+        "type": "scientific_idea",
+        "reason": "Determinism claims all human choices are predetermined by prior physical and psychological causes, leaving no room for radical existential free will."
+      },
+      {
+        "id": "nihilism",
+        "title": "Nihilism",
+        "type": "philosophy",
+        "reason": "Nihilism stops at \"nothing matters\", while Existentialism insists that because nothing is pre-written, you must actively create meaning."
+      }
+    ],
+    "reading_depth": {
+      "quick_intro_word_count": 205,
+      "deep_dive_word_count": 1420,
+      "reading_time_minutes": 6
+    },
+    "section_what_is_this": {
+      "summary": "Existentialism is a modern philosophical tradition holding that human existence precedes essence: we exist first in an unscripted universe, and our identity and meaning are created entirely through our choices.",
+      "central_question": "How should we live when no pre-made purpose, divine blueprint, or objective destiny exists for us?",
+      "main_argument": "Humans possess radical freedom. Because we are not predefined by nature or destiny, we bear complete, unavoidable responsibility for creating our values and our character.",
+      "how_it_works": "A manufactured tool like an scissors has its essence (purpose) designed before it is created. Humans, conversely, are thrown into existence with no preset function. Every action, commitment, and refusal defines who you become.",
+      "introductory_example": "Instead of staying in an unfulfilling career because \"my parents expected it of me,\" an existentialist recognizes that staying is an active choice, ceases using society as an excuse, and assumes full authorship of their path.",
+      "importance": "Dismantles fatalism, passive victimhood, and social conformity, elevating personal accountability to an absolute ethical standard.",
+      "misconceptions": [
+        "Pessimistic despair: Existentialism is not about giving up; it is an active philosophy of creative empowerment.",
+        "Total selfishness: Sartre argued that when choosing for yourself, you simultaneously choose an image of how humanity ought to live.",
+        "Denial of reality: Existentialists acknowledge biological and physical limitations (facticity), but emphasize freedom in how one responds to them."
+      ],
+      "questions_to_consider": [
+        "Where in your life are you currently claiming \"I had no choice\", when in reality you chose the easier path?",
+        "If no one were grading your life, what values would you deliberately choose to build?"
+      ]
+    },
+    "section_origin_context": {
+      "summary": "Rooted in 19th-century critiques of industrial conformity, existentialism exploded into a global intellectual movement in post-WWII Paris.",
+      "era_and_location": "19th Century (Denmark/Germany) -> 1940s-1950s (Paris, France)",
+      "historical_circumstances": "Two devastating World Wars shattered European faith in historical progress, state authority, and religious dogma, forcing a generation to confront raw human vulnerability and moral agency.",
+      "motivating_problem": "When traditional authorities and moral dogmas lose credibility, from where does moral authority and personal purpose originate?",
+      "earlier_influences": [
+        "Soren Kierkegaard: The founder of Christian existentialism who emphasized subjective truth and the agonizing \"leap of faith\".",
+        "Friedrich Nietzsche: The death of God, the critique of herd mentality, and the imperative of self-creation.",
+        "Phenomenology (Husserl & Heidegger): The study of conscious experience and human \"Being-in-the-world\" (Dasein)."
+      ],
+      "evolution_and_development": "Diverged into Christian Existentialism (Kierkegaard, Gabriel Marcel) focusing on faith in an absurd world, and Atheistic Existentialism (Sartre, Beauvoir) arguing that without God, humans are entirely condemned to invent their own morality.",
+      "historical_legacy": "Profoundly shaped modern literature (Camus, Kafka), psychology (Viktor Frankl's Logotherapy), and feminist liberation theory (The Second Sex)."
+    },
+    "section_core_principles": [
+      {
+        "name": "Existence Precedes Essence",
+        "explanation": "Humans exist first, encounter themselves in the world, and only afterward define themselves through their deeds.",
+        "why_it_matters": "Destroys the excuse that \"I was just born this way\" or \"it was my nature to fail\".",
+        "reasoning": "There is no human nature in the sense of a divine plan; a person is nothing other than what they make of themselves.",
+        "example": "A coward is not biologically condemned to cowardice; they are defined as a coward because they repeatedly choose cowardly actions.",
+        "counter_case": "Biological determinism: Genetic predispositions, neurological makeup, and extreme physical disabilities restrict human potential.",
+        "common_misunderstanding": "Believing essence can be chosen by mere daydreaming rather than concrete action.",
+        "relation_to_other_principles": "The core axiomatic premise supporting radical freedom."
+      },
+      {
+        "name": "Radical Freedom & Condemnation to Choose",
+        "explanation": "We are completely free in every waking moment; even refusing to make a choice is itself a choice.",
+        "why_it_matters": "Eliminates all alibis for our moral and personal decisions.",
+        "reasoning": "Even under severe duress, an individual retains the freedom of internal consent, attitude, and moral stance.",
+        "example": "A soldier drafted into an unjust war cannot claim \"I had no choice\"; desertion, resistance, or obedience are all real choices, each carrying real consequences.",
+        "counter_case": "Sociological conditioning: Poverty, systemic oppression, and early childhood trauma dramatically narrow perceived choices.",
+        "common_misunderstanding": "Thinking freedom means omnipotence; existentialists distinguish between factual constraints (facticity) and our freedom of project.",
+        "relation_to_other_principles": "Produces the psychological phenomenon of existential angst."
+      },
+      {
+        "name": "Bad Faith (Mauvaise Foi)",
+        "explanation": "The self-deception of pretending you are an inanimate object without free choice, conforming to social roles to avoid responsibility.",
+        "why_it_matters": "Unmasks the subtle ways people live inauthentic, robot-like lives.",
+        "reasoning": "Freedom creates anxiety; to escape anxiety, people pretend they are helpless victims of circumstance.",
+        "example": "Sartre's famous Parisian cafe waiter who performs his duties with exaggerated, mechanical perfection, pretending his entire identity is \"a waiter\" rather than a free conscious agent.",
+        "counter_case": "Can human consciousness ever be 100% transparent and free of unconscious psychological biases?",
+        "common_misunderstanding": "Confusing bad faith with lying to others; bad faith is primarily a lie told to oneself.",
+        "relation_to_other_principles": "The opposite of authenticity."
+      },
+      {
+        "name": "Angst & The Vertigo of Possibility",
+        "explanation": "Existential dread arises not from fear of external danger, but from the dizzying realization of our own boundless freedom.",
+        "why_it_matters": "Validates that feelings of anxiety are often signs of awakening agency, not medical sickness.",
+        "reasoning": "Kierkegaard described angst as the dizziness of freedom when standing at the edge of an abyss—knowing nothing compels you to jump, and nothing compels you to stay.",
+        "example": "Standing on a high cliff and feeling terrified not because you might slip, but because you suddenly realize you have the physical freedom to throw yourself off.",
+        "counter_case": "Pathological anxiety: Chronic clinical panic disorders caused by neurochemical imbalance rather than philosophical insight.",
+        "common_misunderstanding": "Viewing angst as something to be medicated away rather than embraced as a portal to authentic living.",
+        "relation_to_other_principles": "The psychological cost of recognizing radical freedom."
+      }
+    ],
+    "section_key_thinkers": [
+      {
+        "name": "Jean-Paul Sartre",
+        "link_id": "existentialism",
+        "era": "1905-1980",
+        "role": "Philosopher, Playwright & Novelist",
+        "biographical_context": "Refused the Nobel Prize in Literature; active member of the French Resistance and leader of left-wing post-war intellectuals.",
+        "specific_contribution": "Formulated the definitive philosophical doctrine of atheistic existentialism in Being and Nothingness.",
+        "major_works_or_arguments": "Being and Nothingness, Existentialism is a Humanism, No Exit.",
+        "distinct_perspective": "Radical insistence that consciousness is absolute freedom and that any denial of this freedom constitutes bad faith.",
+        "quote": "Man is condemned to be free; because once thrown into the world, he is responsible for everything he does."
+      },
+      {
+        "name": "Simone de Beauvoir",
+        "link_id": "existentialism",
+        "era": "1908-1986",
+        "role": "Philosopher & Feminist Pioneer",
+        "biographical_context": "Lifelong intellectual partner of Sartre; developed an ethics of ambiguity and grounded existentialism in political reality.",
+        "specific_contribution": "Applied existentialism to gender and power dynamics, proving gender identity is constructed rather than essential.",
+        "major_works_or_arguments": "The Second Sex, The Ethics of Ambiguity.",
+        "distinct_perspective": "More attuned than Sartre to how social oppression and economic dependence physically restrict the exercise of freedom.",
+        "quote": "One is not born, but rather becomes, a woman."
+      },
+      {
+        "name": "Soren Kierkegaard",
+        "link_id": "existentialism",
+        "era": "1813-1855",
+        "role": "Danish Theologian & Father of Existentialism",
+        "biographical_context": "Wrote under colorful pseudonyms in Copenhagen, rebelling against sterile church dogma and Hegelian system-building.",
+        "specific_contribution": "Articulated existential dread, the stages of life (aesthetic, ethical, religious), and subjective truth.",
+        "major_works_or_arguments": "Fear and Trembling, The Concept of Anxiety, Either/Or.",
+        "distinct_perspective": "Insisted that true individuality requires facing dread and taking an absurd \"leap of faith\" into personal relationship with God.",
+        "quote": "Life can only be understood backwards; but it must be lived forwards."
+      }
+    ],
+    "section_everyday_life": {
+      "summary": "Existentialism exposes the excuses we build into modern life and challenges us to own our decisions.",
+      "scenarios": [
+        {
+          "title": "Trapped in a Prescribed Career Track",
+          "context": "You work in corporate finance because family pressure dictated that safe route, but you feel completely hollow inside.",
+          "application_steps": [
+            "Confront bad faith: Admit honestly that staying is your own active choice to trade autonomy for financial safety.",
+            "Acknowledge radical freedom: Recognize that you are not legally or biologically forced to stay; the cage door is unlocked.",
+            "Accept responsibility: If you decide to transition careers, own the financial risk without blaming others if things get hard.",
+            "Live authentically: Align your daily labor with what you genuinely value, not what confers easy social prestige."
+          ],
+          "reflection": "Authenticity is not easy or comfortable; it is the refusal to sleepwalk through someone else's script."
+        }
+      ],
+      "common_mistakes": [
+        "Believing freedom means you have no duties toward others.",
+        "Mistaking consumerist \"self-expression\" for genuine philosophical authenticity."
+      ],
+      "limitations": "Existentialism sometimes underestimates the crushing weight of systemic poverty, war, and neurological disease on human decision-making."
+    },
+    "section_critical_perspectives": {
+      "proponent_arguments": "Proponents argue existentialism restores dignity and supreme agency to individuals in an era of corporate dehumanization and mass conformity.",
+      "critic_arguments": "Structuralist thinkers (like Michel Foucault and Claude Levi-Strauss) criticized existentialism for naive humanism, proving human choices are largely determined by subconscious language, culture, and power structures.",
+      "limitations_and_objections": [
+        "Is a refugee fleeing famine really \"condemned to be free\" in the same way as an affluent Parisian intellectual sitting in a cafe?",
+        "If all values are created by humans, does existentialism lead to moral relativism where no action can be objectively condemned?"
+      ],
+      "response_to_objections": "Sartre answered that in willing one's own freedom, one must necessarily will the freedom of all other human beings, establishing a universal basis for human rights and solidarity.",
+      "unresolved_debates": "The ongoing clash between existential agency and modern neuroscientific determinism."
+    },
+    "section_connected_ideas": [
+      {
+        "id": "absurdism",
+        "title": "Absurdism",
+        "type": "philosophy",
+        "relationship_type": "Sister Philosophy",
+        "explanation": "Both reject pre-made divine purpose. But while Existentialists say \"create your own meaning,\" Camus warns that inventing subjective meaning is just another comforting illusion; he urges living defiantly without needing meaning at all."
+      },
+      {
+        "id": "stoicism",
+        "title": "Stoicism",
+        "type": "philosophy",
+        "relationship_type": "Ancient Counterpart in Agency",
+        "explanation": "Both demand fierce personal responsibility and focus on internal choice. But Stoics believe in an objective, rational cosmic nature to live by, whereas Existentialists reject all pre-existing human nature."
+      },
+      {
+        "id": "nihilism",
+        "title": "Nihilism",
+        "type": "philosophy",
+        "relationship_type": "The Abyss to Overcome",
+        "explanation": "Nihilism stops at the realization that life has no objective meaning. Existentialism takes that realization as the starting line for radical self-creation."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "absurdism",
+    "slug": "absurdism",
+    "title": "Absurdism",
+    "type": "philosophy",
+    "hook": "WHAT IF SEARCHING FOR LIFE'S ULTIMATE MEANING IS IMPOSSIBLE, YET YOU MUST LIVE FULLY ANYWAY?",
+    "short_description": "Living defiantly with joy and passion despite knowing the universe will never answer our search for ultimate meaning.",
+    "detailed_description": "The \"Absurd\" is the irreconcilable conflict between humanity's deep craving for purpose and the cold, chaotic, indifferent silence of the universe. Camus argues against suicide (giving up) and against false religious or political dogma (philosophical surrender). Instead, he advocates revolt: embracing life with passionate freedom and defiance.",
+    "origin_context": "Pioneered by Albert Camus in 1942 through his seminal philosophical essay \"The Myth of Sisyphus\" and novel \"The Stranger\".",
+    "core_principles": [
+      "The Absurd Encounter: The collision between human desire for order and a meaningless universe.",
+      "Three Responses: Physical suicide (escape), Philosophical suicide (blind faith), or Defiance (authentic life).",
+      "The Absurd Hero: Rolling the boulder up the hill like Sisyphus, finding happiness in the struggle itself."
+    ],
+    "everyday_example": "Knowing that in 5 billion years the sun will engulf the earth does not stop you from savoring a hot cup of coffee this morning, laughing with a friend, and painting a canvas today. You live richly without needing cosmic approval.",
+    "background_style": "absurdist_vortex",
+    "key_people": [
+      {
+        "name": "Albert Camus",
+        "role": "French-Algerian Author & Philosopher",
+        "era": "1913–1960",
+        "quote": "One must imagine Sisyphus happy."
+      },
+      {
+        "name": "Franz Kafka",
+        "role": "Bohemian Novelist",
+        "era": "1883–1924",
+        "quote": "There is an infinite amount of hope in the universe... but not for us."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "albert-camus",
+        "title": "Albert Camus",
+        "type": "philosopher",
+        "reason": "The founder and principal voice of Absurdist revolt"
+      },
+      {
+        "id": "existentialism",
+        "title": "Existentialism",
+        "type": "philosophy",
+        "reason": "Shares the view that objective meaning is absent, but differs in response"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "stoicism",
+        "title": "Stoicism",
+        "type": "philosophy",
+        "reason": "Stoics believe the universe is governed by a rational cosmic order (Logos), whereas Absurdists believe the universe is fundamentally irrational."
+      },
+      {
+        "id": "rationalism",
+        "title": "Rationalism",
+        "type": "philosophy",
+        "reason": "Rationalism claims human intellect can decipher the complete underlying order of reality."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "taoism",
+    "slug": "taoism",
+    "title": "Taoism (Daoism)",
+    "type": "philosophy",
+    "hook": "WHAT IF TRYING TOO HARD TO CONTROL THINGS IS THE EXACT REASON THEY FAIL?",
+    "short_description": "An ancient Eastern philosophy of aligning with the natural flow of the universe through effortless action (Wu Wei).",
+    "detailed_description": "Taoism teaches that there is an underlying, nameless principle that animates the cosmos: the Tao (The Way). Human suffering emerges when we fight this natural current through rigid agendas, arrogance, and forced striving. By practicing Wu Wei (non-contrived, effortless action) and simplicity, one achieves harmony with nature.",
+    "origin_context": "Ancient China, 4th–6th Century BC, codified primarily in the Tao Te Ching by Lao Tzu and writings of Zhuangzi.",
+    "core_principles": [
+      "Wu Wei (Effortless Action): Acting in flow without force, like water wearing down jagged stone.",
+      "Yin and Yang: Harmony through the balance of complementary opposites (light/dark, soft/hard).",
+      "The Uncarved Block (Pu): Returning to a state of natural simplicity and unconditioned openness."
+    ],
+    "everyday_example": "In sports or music, when you overthink every finger movement you stumble; when you enter a flow state, your hands move effortlessly in tune with the instrument. That is Wu Wei in action.",
+    "background_style": "taoist_flow",
+    "key_people": [
+      {
+        "name": "Lao Tzu",
+        "role": "Ancient Chinese Sage",
+        "era": "6th Century BC",
+        "quote": "Nature does not hurry, yet everything is accomplished."
+      },
+      {
+        "name": "Zhuangzi",
+        "role": "Chinese Philosopher & Storyteller",
+        "era": "369–286 BC",
+        "quote": "Flow with whatever is happening and let your mind be free."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "wabi-sabi",
+        "title": "Wabi-Sabi",
+        "type": "philosophy",
+        "reason": "Japanese aesthetic rooted in Taoist/Zen reverence for impermanence and nature"
+      },
+      {
+        "id": "chaos-theory",
+        "title": "Chaos Theory",
+        "type": "scientific_idea",
+        "reason": "Scientific understanding that complex systems have natural currents that resist brute force control"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "deontology",
+        "title": "Kantian Deontology",
+        "type": "philosophy",
+        "reason": "Deontology governs life by strict, rigid, non-negotiable moral rules, whereas Taoism advocates flexible, spontaneous alignment with context."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "epicureanism",
+    "slug": "epicureanism",
+    "title": "Epicureanism",
+    "type": "philosophy",
+    "hook": "WHAT IF LUXURY DOES NOT MAKE US HAPPY, BUT TRANQUILITY AND DEEP FRIENDSHIP DO?",
+    "short_description": "A philosophy advocating for a simple life, free from mental anxiety and physical pain, surrounded by good friends.",
+    "detailed_description": "Often mischaracterized as reckless hedonism, Epicurus actually taught that chasing endless luxuries, fame, and wealth creates anxiety. Instead, true pleasure (ataraxia & aponia) is the absence of mental disturbance and physical pain, achieved through simple food, philosophical conversation, and close community.",
+    "origin_context": "Founded by Epicurus around 307 BC in Athens, where he purchased a house and walled garden (The Garden) welcoming all people.",
+    "core_principles": [
+      "Pleasure as the Highest Good: Defined soberly as freedom from fear and bodily pain.",
+      "Categorization of Desires: Natural & necessary (water, friends), natural & unnecessary (luxury food), unnatural (fame, power).",
+      "Elimination of the Fear of Death: \"When we exist, death is not; when death exists, we are not.\""
+    ],
+    "everyday_example": "Instead of going into debt to buy an exotic sports car to impress strangers, an Epicurean shares homemade pasta in a cozy garden with three lifelong friends, laughing until midnight without financial stress.",
+    "background_style": "epicurean_garden",
+    "key_people": [
+      {
+        "name": "Epicurus",
+        "role": "Greek Philosopher",
+        "era": "341–270 BC",
+        "quote": "Do not spoil what you have by desiring what you have not; remember that what you now have was once among the things you only hoped for."
+      },
+      {
+        "name": "Lucretius",
+        "role": "Roman Poet & Philosopher",
+        "era": "99–55 BC",
+        "quote": "From nothing, nothing can become."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "hedonic-adaptation",
+        "title": "Hedonic Adaptation",
+        "type": "concept",
+        "reason": "Psychological mechanism explaining why luxury fails to raise baseline happiness"
+      },
+      {
+        "id": "experience-machine",
+        "title": "The Experience Machine",
+        "type": "thought_experiment",
+        "reason": "Tests whether pure simulated pleasure is what humans truly value"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "stoicism",
+        "title": "Stoicism",
+        "type": "philosophy",
+        "reason": "Stoics view civic duty, hardship, and public endurance as moral imperatives, whereas Epicureans intentionally step back from politics to protect tranquility."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "cynicism",
+    "slug": "cynicism",
+    "title": "Ancient Cynicism",
+    "type": "philosophy",
+    "hook": "WHAT IF SOCIETY'S SOCIAL STATUS AND WEALTH ARE JUST EXPENSIVE PRISONS?",
+    "short_description": "Living radically free by rejecting artificial social conventions, consumerism, and vanity in favor of raw nature.",
+    "detailed_description": "Unlike modern pessimism, ancient Cynicism was a radical ethical movement. The Cynics lived in public defiance of wealth, power, and manners, asserting that virtue and self-sufficiency (autarky) are all one needs. When Alexander the Great offered Diogenes any favor in the world, Diogenes famously replied: \"Stand a little out of my sun.\"",
+    "origin_context": "Ancient Greece, 5th Century BC, established by Antisthenes (a student of Socrates) and popularized by Diogenes of Sinope.",
+    "core_principles": [
+      "Askēsis: Rigorous mental and physical training to shed dependency on comforts.",
+      "Parrhesia: Outspoken, fearless truth-telling directly to kings and crowds.",
+      "Cosmopolitanism: Proclaiming oneself a \"citizen of the world\" rather than beholden to any state."
+    ],
+    "everyday_example": "Refusing to buy a high-end designer watch to impress coworkers at a dinner, choosing instead worn sneakers and speaking your honest mind without fearing social disapproval.",
+    "background_style": "cynic_bark",
+    "key_people": [
+      {
+        "name": "Diogenes of Sinope",
+        "role": "Greek Cynic Philosopher",
+        "era": "412–323 BC",
+        "quote": "I am looking for an honest human."
+      },
+      {
+        "name": "Antisthenes",
+        "role": "Founder of Cynicism",
+        "era": "445–365 BC",
+        "quote": "Virtue is a matter of actions and does not require many words or extensive learning."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "diogenes",
+        "title": "Diogenes of Sinope",
+        "type": "philosopher",
+        "reason": "The living embodiment of Cynic philosophy"
+      },
+      {
+        "id": "stoicism",
+        "title": "Stoicism",
+        "type": "philosophy",
+        "reason": "Stoicism was directly born from Cynicism, softened for civic duty"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "utilitarianism",
+        "title": "Utilitarianism",
+        "type": "philosophy",
+        "reason": "Utilitarianism relies on institutional systemic calculation of social welfare, which Cynics mock as artificial bureaucracy."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "utilitarianism",
+    "slug": "utilitarianism",
+    "title": "Utilitarianism",
+    "type": "philosophy",
+    "hook": "SHOULD AN ACTION BE JUDGED ONLY BY ITS CONSEQUENCES?",
+    "short_description": "An ethical theory holding that the most moral action is the one that produces the greatest happiness for the greatest number.",
+    "detailed_description": "Utilitarianism is a consequentialist framework: motives and rigid rules matter less than measurable outcomes. An action is morally right if it maximizes overall wellbeing and minimizes net suffering for all sentient beings affected, counting every individual's happiness equally.",
+    "origin_context": "Formulated in 18th and 19th century Britain by Jeremy Bentham and refined by John Stuart Mill.",
+    "core_principles": [
+      "The Greatest Happiness Principle: Actions are right in proportion as they tend to promote happiness.",
+      "Equal Consideration of Interests: Nobody's pleasure or pain is inherently superior to another's.",
+      "Consequentialism: Outcomes determine moral worth, not intentions."
+    ],
+    "everyday_example": "A government deciding whether to allocate public funds to build an opera house for 5,000 enthusiasts or clean water infrastructure for 200,000 people. A utilitarian unequivocally funds the water infrastructure.",
+    "background_style": "utilitarian_scales",
+    "key_people": [
+      {
+        "name": "Jeremy Bentham",
+        "role": "English Philosopher & Reformer",
+        "era": "1748–1832",
+        "quote": "It is the greatest happiness of the greatest number that is the measure of right and wrong."
+      },
+      {
+        "name": "John Stuart Mill",
+        "role": "Philosopher & Political Economist",
+        "era": "1806–1873",
+        "quote": "Better to be Socrates dissatisfied than a fool satisfied."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "trolley-problem",
+        "title": "The Trolley Problem",
+        "type": "thought_experiment",
+        "reason": "The classic dilemma testing utilitarian calculation versus moral intuition"
+      },
+      {
+        "id": "veil-of-ignorance",
+        "title": "Veil of Ignorance",
+        "type": "thought_experiment",
+        "reason": "A contrasting thought experiment on designing a just society"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "deontology",
+        "title": "Kantian Deontology",
+        "type": "philosophy",
+        "reason": "Kant states that some actions (like lying or sacrificing an innocent) are inherently immoral regardless of how good the consequences are."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "deontology",
+    "slug": "deontology",
+    "title": "Kantian Deontology",
+    "type": "philosophy",
+    "hook": "WHAT IF SOME ACTIONS ARE ALWAYS WRONG, NO MATTER HOW GOOD THE OUTCOME?",
+    "short_description": "Duty-based ethics asserting that moral laws are universal and people must never be treated merely as a means to an end.",
+    "detailed_description": "Immanuel Kant argued that morality does not depend on consequences, feelings, or circumstances, but on duty derived from pure practical reason. Through the Categorical Imperative, you must act only according to principles that you could rationally wish to become universal laws for all humanity.",
+    "origin_context": "Enlightenment Germany, 1785, introduced in Kant's \"Groundwork of the Metaphysics of Morals\".",
+    "core_principles": [
+      "Categorical Imperative: Act only on maxims you would will to become universal law.",
+      "The Humanity Principle: Treat humanity always as an end in itself, never merely as an instrument.",
+      "Good Will: Pure moral duty is the only thing good without qualification."
+    ],
+    "everyday_example": "If a friend asks you to lie to their boss to cover up an unexcused absence, deontology says lying is wrong because if everyone lied whenever convenient, trust and communication would collapse universally.",
+    "background_style": "deontology_geometry",
+    "key_people": [
+      {
+        "name": "Immanuel Kant",
+        "role": "German Enlightenment Philosopher",
+        "era": "1724–1804",
+        "quote": "Act in such a way that you treat humanity, whether in your own person or in the person of any other, never merely as a means to an end, but always at the same time as an end."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "trolley-problem",
+        "title": "The Trolley Problem",
+        "type": "thought_experiment",
+        "reason": "Deontology refuses to push the fat man or actively murder one to save five"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "utilitarianism",
+        "title": "Utilitarianism",
+        "type": "philosophy",
+        "reason": "Utilitarianism happily breaks rules if the net outcome produces more happiness."
+      },
+      {
+        "id": "pragmatism",
+        "title": "Pragmatism",
+        "type": "philosophy",
+        "reason": "Pragmatism evaluates truth and ethics based on what works in practical human experience."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "ship-of-theseus",
+    "slug": "ship-of-theseus",
+    "title": "Ship of Theseus",
+    "type": "paradox",
+    "hook": "IF EVERY PLANK OF A SHIP IS GRADUALLY REPLACED OVER TIME, IS IT STILL THE SAME SHIP?",
+    "short_description": "An ancient paradox questioning what constitutes identity: material components or continuous form.",
+    "detailed_description": "Theseus sailed a legendary wooden ship. Over centuries of voyages, as individual wooden planks rotted, Athenians replaced them one by one with fresh timber until not a single original piece remained. Is it still the Ship of Theseus? Furthermore, if someone collected all the discarded old planks and rebuilt a ship, which one is the original?",
+    "origin_context": "Recorded by Greek historian Plutarch in \"Life of Theseus\", late 1st century AD, discussed earlier by Heraclitus and Plato.",
+    "core_principles": [
+      "Identity Over Time: What makes an entity persistent across changing material states?",
+      "Constitution vs Continuity: Is something defined by its physical matter or by its continuous pattern?",
+      "Human Analogy: Almost every cell in your human body is replaced every 7 to 10 years; what makes you \"you\"?"
+    ],
+    "everyday_example": "Your favorite rock band from 30 years ago has replaced the drummer, guitarist, bassist, and lead singer over time. If they perform on stage tomorrow with zero original members, are you watching the original band?",
+    "background_style": "paradox_timber",
+    "key_people": [
+      {
+        "name": "Plutarch",
+        "role": "Greek Historian & Biographer",
+        "era": "46–119 AD",
+        "quote": "This ship became a standing example among the philosophers for the question of things that grow."
+      },
+      {
+        "name": "Thomas Hobbes",
+        "role": "English Philosopher",
+        "era": "1588–1679",
+        "quote": "Introduced the second puzzle of rebuilding the ship from the rotten planks."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "quantum-superposition",
+        "title": "Quantum Superposition",
+        "type": "scientific_idea",
+        "reason": "Challenges conventional assumptions about definite states and physical identity"
+      },
+      {
+        "id": "cognitive-dissonance",
+        "title": "Cognitive Dissonance",
+        "type": "concept",
+        "reason": "Mental friction when contradictory ideas about identity clash"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "determinism",
+        "title": "Determinism",
+        "type": "scientific_idea",
+        "reason": "Classical determinism views physical particles as strictly continuous trajectories without ambiguity."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "fermi-paradox",
+    "slug": "fermi-paradox",
+    "title": "The Fermi Paradox",
+    "type": "paradox",
+    "hook": "IF BILLIONS OF STARS EXIST IN OUR GALAXY, WHERE IS EVERYBODY?",
+    "short_description": "The striking contradiction between high probability estimates for extraterrestrial civilizations and the complete lack of evidence.",
+    "detailed_description": "Our Milky Way galaxy has over 100 billion stars, many billions of years older than our Sun. Even at sub-light speeds, an interstellar civilization would need only a few million years to colonize the entire galaxy. Yet, our sky is completely silent. Physicist Enrico Fermi famously asked his colleagues at lunch: \"Where is everybody?\"",
+    "origin_context": "Conceived casually by Nobel laureate Enrico Fermi during a lunch discussion at Los Alamos in 1950.",
+    "core_principles": [
+      "Drake Equation vs Cosmic Silence: Probability math predicts abundance, yet observations yield zero.",
+      "Candidate Hypotheses: The Great Filter (extinction barrier), Zoo Hypothesis (they observe in secret), Rare Earth (life is uniquely rare)."
+    ],
+    "everyday_example": "Imagine walking through a massive 10,000-room hotel with all lights on, elevators running, and kitchens stocked, but finding zero guests and zero footprints across all 100 floors.",
+    "background_style": "cosmic_abyss",
+    "key_people": [
+      {
+        "name": "Enrico Fermi",
+        "role": "Italian-American Physicist",
+        "era": "1901–1954",
+        "quote": "Where is everybody?"
+      },
+      {
+        "name": "Robin Hanson",
+        "role": "Economist & Futurist",
+        "era": "1959–Present",
+        "quote": "Coined \"The Great Filter\" hypothesis as a solution to Fermi's silence."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "the-great-filter",
+        "title": "The Great Filter",
+        "type": "historical_idea",
+        "reason": "The leading theoretical hurdle explaining why civilizations vanish before interstellar expansion"
+      },
+      {
+        "id": "simulation-hypothesis",
+        "title": "Simulation Hypothesis",
+        "type": "scientific_idea",
+        "reason": "Offers an alternative explanation: our reality is a local rendering without aliens"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "anthropic-principle",
+        "title": "Anthropic Principle",
+        "type": "scientific_idea",
+        "reason": "Argues our observations are conditioned on the specific conditions required for our own existence."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "grandfather-paradox",
+    "slug": "grandfather-paradox",
+    "title": "The Grandfather Paradox",
+    "type": "paradox",
+    "hook": "IF YOU TRAVEL BACK IN TIME AND PREVENT YOUR GRANDPARENTS FROM MEETING, HOW WERE YOU BORN TO TRAVEL BACK?",
+    "short_description": "A logical time-travel paradox showing the causal impossibility of changing the past in a single timeline.",
+    "detailed_description": "If backwards time travel is possible and you alter a past event essential to your own birth, you create a causal loop: you were never born, meaning you could never build the time machine, meaning your grandparents did meet, meaning you were born. Physics solutions suggest either the Novikov Self-Consistency principle (the timeline resists contradiction) or the Many-Worlds interpretation (branching parallel universes).",
+    "origin_context": "Popularized in 1930s science fiction magazines and formally explored in theoretical relativity and quantum physics.",
+    "core_principles": [
+      "Causal Loops: An effect preceding its own cause.",
+      "Novikov Self-Consistency: Any action a time traveler takes in the past has already been part of history.",
+      "Everett Many-Worlds: Altering the past simply branches into an alternative quantum reality."
+    ],
+    "everyday_example": "Trying to delete the email account that you used to send yourself the login password to the server. If you succeed, you lose the password and can never delete the account.",
+    "background_style": "temporal_loop",
+    "key_people": [
+      {
+        "name": "Igor Novikov",
+        "role": "Russian Theoretical Physicist & Cosmologist",
+        "era": "1935–Present",
+        "quote": "Proposed the principle of self-consistency in closed timelike curves."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "quantum-superposition",
+        "title": "Quantum Superposition",
+        "type": "scientific_idea",
+        "reason": "Quantum mechanics provides mathematical foundations for multiverse time branches"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "determinism",
+        "title": "Determinism",
+        "type": "scientific_idea",
+        "reason": "Classical determinism allows only one unalterable chronological chain of cause and effect."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "trolley-problem",
+    "slug": "trolley-problem",
+    "title": "The Trolley Problem",
+    "type": "thought_experiment",
+    "hook": "WOULD YOU ACTIVELY PULL A LEVER TO SACRIFICE ONE PERSON TO SAVE FIVE?",
+    "short_description": "A famous moral thought experiment examining the tension between utilitarian calculation and ethical rules.",
+    "detailed_description": "A runaway trolley is speeding down tracks toward five workers who cannot escape. You stand next to a lever. If you pull it, the trolley diverts to a side track where it will kill one worker. Do you pull the lever? Most people say yes. But if you must physically push a heavy stranger off a bridge to stop the train, most say no - even though the math (1 for 5) is identical.",
+    "origin_context": "Introduced by British philosopher Philippa Foot in 1967 and expanded by Judith Jarvis Thomson.",
+    "core_principles": [
+      "Consequentialism vs Deontology: Maximizing numbers versus respecting intrinsic moral rights.",
+      "Action vs Inaction: Is allowing five to die worse than actively causing one death?",
+      "Emotional Distance: How physical proximity alters human moral judgment."
+    ],
+    "everyday_example": "Autonomous self-driving vehicle algorithms deciding how to steer in an unavoidable collision: protect the car's passengers or steer towards a single pedestrian to avoid hitting a school bus.",
+    "background_style": "trolley_tracks",
+    "key_people": [
+      {
+        "name": "Philippa Foot",
+        "role": "British Moral Philosopher",
+        "era": "1920–2010",
+        "quote": "Invented the trolley problem to dissect the doctrine of double effect."
+      },
+      {
+        "name": "Judith Jarvis Thomson",
+        "role": "American Philosopher",
+        "era": "1929–2020",
+        "quote": "Introduced the \"Fat Man\" bridge variation."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "utilitarianism",
+        "title": "Utilitarianism",
+        "type": "philosophy",
+        "reason": "The moral philosophy that unambiguously prescribes pulling the lever"
+      },
+      {
+        "id": "deontology",
+        "title": "Kantian Deontology",
+        "type": "philosophy",
+        "reason": "The moral philosophy that forbids using a person merely as an instrument"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "cynicism",
+        "title": "Ancient Cynicism",
+        "type": "philosophy",
+        "reason": "Cynics mock academic dilemma puzzles as detached from real spontaneous virtuous living."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "experience-machine",
+    "slug": "experience-machine",
+    "title": "The Experience Machine",
+    "type": "thought_experiment",
+    "hook": "IF A MACHINE COULD SIMULATE PERFECT HAPPINESS FOR THE REST OF YOUR LIFE, WOULD YOU PLUG IN?",
+    "short_description": "A thought experiment challenging hedonism by asking if we care about reality more than synthetic pleasure.",
+    "detailed_description": "Philosopher Robert Nozick asks: Suppose super-neuroscientists built a machine that could stimulate your brain so you would experience writing a great novel, scoring a winning goal, or falling in love, without ever knowing you are floating in a tank with electrodes. You can program any life you desire. Would you permanently plug in?",
+    "origin_context": "Formulated by Robert Nozick in his 1974 book \"Anarchy, State, and Utopia\".",
+    "core_principles": [
+      "Beyond Hedonism: Proves that humans value authentic contact with reality, not just internal neural sensations.",
+      "Desire to Do, Not Just Experience: We want to actually achieve things and be a certain kind of person.",
+      "Matrix Precursor: Directly inspired the central philosophical premise of the movie \"The Matrix\"."
+    ],
+    "everyday_example": "Choosing to spend months training and climbing a real mountain in freezing rain versus playing a hyper-realistic VR climbing video game in your living room.",
+    "background_style": "cyber_grid",
+    "key_people": [
+      {
+        "name": "Robert Nozick",
+        "role": "American Political Philosopher",
+        "era": "1938–2002",
+        "quote": "We learn that something matters to us in addition to experience by imagining an experience machine and then realizing that we would not use it."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "simulation-hypothesis",
+        "title": "Simulation Hypothesis",
+        "type": "scientific_idea",
+        "reason": "Explores the cosmological version where we may already be plugged into a simulation"
+      },
+      {
+        "id": "epicureanism",
+        "title": "Epicureanism",
+        "type": "philosophy",
+        "reason": "Philosophical inquiry into the true nature of human pleasure and flourishing"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "hedonic-adaptation",
+        "title": "Hedonic Adaptation",
+        "type": "concept",
+        "reason": "Shows how human minds adapt to any state of pleasure, making permanent ecstasy neurologically impossible."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "veil-of-ignorance",
+    "slug": "veil-of-ignorance",
+    "title": "The Veil of Ignorance",
+    "type": "thought_experiment",
+    "hook": "HOW WOULD YOU DESIGN SOCIETY IF YOU HAD NO IDEA WHO YOU WOULD BE IN IT?",
+    "short_description": "A method for determining justice by imagining creating rules without knowing your wealth, gender, or status.",
+    "detailed_description": "John Rawls proposes an \"Original Position\": imagine you and others must agree on the fundamental laws of society behind a \"Veil of Ignorance\". You don't know if you will be born rich or poor, healthy or disabled, gifted or disadvantaged, majority or minority. Under this condition, self-interest forces you to design a genuinely fair society that protects the most vulnerable.",
+    "origin_context": "Published by American philosopher John Rawls in \"A Theory of Justice\" in 1971.",
+    "core_principles": [
+      "Fairness through Impartiality: Eliminates bias caused by personal privilege.",
+      "The Difference Principle: Social and economic inequalities are permissible only if they benefit the least-advantaged members of society.",
+      "Equal Basic Liberties: Everyone must have identical fundamental rights."
+    ],
+    "everyday_example": "When two siblings are sharing the last slice of cake, one child cuts the slice and the other gets to choose which piece to take. The cutter naturally makes the cut 50/50 down the center to protect themselves.",
+    "background_style": "veil_parchment",
+    "key_people": [
+      {
+        "name": "John Rawls",
+        "role": "American Moral & Political Philosopher",
+        "era": "1921–2002",
+        "quote": "Justice is the first virtue of social institutions, as truth is of systems of thought."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "utilitarianism",
+        "title": "Utilitarianism",
+        "type": "philosophy",
+        "reason": "Rawls developed the Veil of Ignorance specifically to counter utilitarianism's willingness to sacrifice minority interests"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "machiavellianism",
+        "title": "Machiavellian Realpolitik",
+        "type": "historical_idea",
+        "reason": "Views political power as ruthless conquest by the strong, rejecting idealized moral contracts."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "cognitive-dissonance",
+    "slug": "cognitive-dissonance",
+    "title": "Cognitive Dissonance",
+    "type": "concept",
+    "hook": "WHY DO WE RATIONALIZE OUR MISTAKES INSTEAD OF ADMITTING WE WERE WRONG?",
+    "short_description": "The psychological discomfort felt when holding two contradictory beliefs, driving us to invent excuses.",
+    "detailed_description": "When our actions conflict with our self-image or core beliefs (e.g. knowing smoking is deadly while smoking a pack a day), our brain experiences acute mental stress. Rather than changing the difficult behavior or admitting error, our subconscious quickly alters our beliefs or invents rationalizations to restore internal harmony.",
+    "origin_context": "Formulated in 1957 by social psychologist Leon Festinger after studying an apocalyptic cult whose prophecy failed.",
+    "core_principles": [
+      "Mental Friction: Contradictions between actions and values cause measurable emotional distress.",
+      "Three Modes of Reduction: Change behavior, change belief, or add justifying rationalizations.",
+      "Confirmation Bias Link: We selectively consume news that validates our existing choices to avoid dissonance."
+    ],
+    "everyday_example": "Buying an expensive gym membership that you never use. Instead of admitting you wasted $1,000, you tell yourself: \"Well, having the membership motivates me mentally, so it was worth the investment.\"",
+    "background_style": "dissonance_fracture",
+    "key_people": [
+      {
+        "name": "Leon Festinger",
+        "role": "American Social Psychologist",
+        "era": "1919–1989",
+        "quote": "A man with a conviction is a hard man to change. Tell him you disagree and he turns away."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "confirmation-bias",
+        "title": "Confirmation Bias",
+        "type": "concept",
+        "reason": "The mental filter we use to preserve our comforting cognitive bubble"
+      },
+      {
+        "id": "hedonic-adaptation",
+        "title": "Hedonic Adaptation",
+        "type": "concept",
+        "reason": "Another fundamental psychological reset mechanism of the human mind"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "socratic-irony",
+        "title": "Socratic Method & Intellectual Humility",
+        "type": "concept",
+        "reason": "Socrates actively embraced cognitive contradictions to purge false knowledge and find truth."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "dichotomy-of-control",
+    "slug": "dichotomy-of-control",
+    "title": "The Dichotomy of Control",
+    "type": "concept",
+    "hook": "HOW MUCH OF YOUR ANXIETY COMES FROM TRYING TO CONTROL THINGS YOU SIMPLY CANNOT?",
+    "short_description": "The practical division of all things in the universe into what is in your power and what is not.",
+    "detailed_description": "Epictetus opened his Enchiridion with the rule: Some things are up to us, and some things are not. Up to us are opinion, desire, aversion, and our own actions. Not up to us are body, property, reputation, and the behavior of other people. If you desire things outside your control, you become an enslaved puppet of circumstances.",
+    "origin_context": "Ancient Roman Stoicism, formalized by Epictetus in 108 AD in his Discourses.",
+    "core_principles": [
+      "Internal Locus: Your effort, honesty, focus, and mindset belong to you.",
+      "External Reality: The weather, stock market, elections, and other people belong to the world.",
+      "Emotional Immunity: Ceasing to demand that reality conform to your private wishes."
+    ],
+    "everyday_example": "Preparing thoroughly for a job interview (100% within your control), but remaining completely calm if the company promotes an internal candidate instead (0% within your control).",
+    "background_style": "control_circle",
+    "key_people": [
+      {
+        "name": "Epictetus",
+        "role": "Stoic Philosopher & Teacher",
+        "era": "50–135 AD",
+        "quote": "Make the best use of what is in your power, and take the rest as it happens."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "stoicism",
+        "title": "Stoicism",
+        "type": "philosophy",
+        "reason": "The broader philosophical school built atop the Dichotomy of Control"
+      },
+      {
+        "id": "amor-fati",
+        "title": "Amor Fati",
+        "type": "concept",
+        "reason": "Taking the Dichotomy of Control a step further: loving whatever external fate brings"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "determinism",
+        "title": "Determinism",
+        "type": "scientific_idea",
+        "reason": "Hard determinism argues that even your internal decisions are products of prior physical brain states."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "hedonic-adaptation",
+    "slug": "hedonic-adaptation",
+    "title": "Hedonic Adaptation",
+    "type": "concept",
+    "hook": "WHY DOES WINNING THE LOTTERY OR BUYING A DREAM CAR ONLY MAKE US HAPPY FOR A FEW MONTHS?",
+    "short_description": "The observed psychological tendency of humans to quickly return to a baseline level of happiness after major life changes.",
+    "detailed_description": "Also known as the \"hedonic treadmill,\" this psychological principle explains that whether you experience a massive positive event (lottery, promotion, dream home) or a negative one (breakup, injury), your psychological system rapidly habituates to the new baseline. Within months, your subjective happiness returns to its set point.",
+    "origin_context": "Coined by Brickman and Campbell in 1971, reaffirmed by modern positive psychology researchers.",
+    "core_principles": [
+      "The Set Point: Everyone has a baseline happiness temperament determined by biology and mindset.",
+      "Diminishing Emotional Returns: Novel luxuries quickly become taken-for-granted expectations.",
+      "Intentional Gratitude: Overcoming adaptation through negative visualization and active appreciation."
+    ],
+    "everyday_example": "Upgrading your phone to the newest flagship model. On Day 1, you marvel at the screen and cameras; by Day 14, you scroll on it with the exact same emotional neutrality as your old phone.",
+    "background_style": "treadmill_wave",
+    "key_people": [
+      {
+        "name": "Philip Brickman",
+        "role": "American Social Psychologist",
+        "era": "1943–1982",
+        "quote": "Conducted the landmark study comparing lottery winners and paraplegics."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "epicureanism",
+        "title": "Epicureanism",
+        "type": "philosophy",
+        "reason": "Ancient philosophy that predicted hedonic adaptation and advised against chasing luxury"
+      },
+      {
+        "id": "experience-machine",
+        "title": "The Experience Machine",
+        "type": "thought_experiment",
+        "reason": "Explores whether permanent synthetic pleasure could overcome hedonic adaptation"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "hedonism",
+        "title": "Hedonism",
+        "type": "philosophy",
+        "reason": "Hedonism assumes that stacking more physical pleasures directly yields a better life."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "marcus-aurelius",
+    "slug": "marcus-aurelius",
+    "title": "Marcus Aurelius",
+    "type": "philosopher",
+    "hook": "HOW DID THE MOST POWERFUL MAN IN THE WORLD STAY HUMBLE AND GROUNDED?",
+    "short_description": "The Roman Emperor who governed an empire while secretly writing personal notes on duty, resilience, and mortality.",
+    "detailed_description": "Marcus Aurelius ruled the Roman Empire during the Antonine Plague, foreign invasions, and betrayals. Yet every night by candlelight in his military tent, he wrote private reminders to himself - never meant for publication - on keeping his ego in check, serving humanity, and accepting the brevity of existence. These private writings became \"Meditations\".",
+    "origin_context": "Rome, 161–180 AD, the last of the \"Five Good Emperors\".",
+    "core_principles": [
+      "Duty to the Human Cosmopolis: We are made to cooperate like hands, feet, and rows of the upper and lower teeth.",
+      "Inner Citadel: No person can harm your character unless you allow them to corrupt your integrity.",
+      "Simplicity in Power: Resisting the poison of imperial hubris."
+    ],
+    "everyday_example": "When confronted by rude or ungrateful colleagues, remembering Marcus's morning note: \"When you wake up in the morning, tell yourself: the people I deal with today will be meddling, ungrateful, arrogant, dishonest, jealous, and surly. They are like this because they cannot distinguish good from evil. But I have seen the beauty of good.\"",
+    "background_style": "roman_marble",
+    "key_people": [
+      {
+        "name": "Marcus Aurelius",
+        "role": "Emperor of Rome & Author of Meditations",
+        "era": "121–180 AD",
+        "quote": "Waste no more time arguing about what a good man should be. Be one."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "stoicism",
+        "title": "Stoicism",
+        "type": "philosophy",
+        "reason": "The philosophy that guided Marcus through pandemic, war, and betrayal"
+      },
+      {
+        "id": "dichotomy-of-control",
+        "title": "Dichotomy of Control",
+        "type": "concept",
+        "reason": "The mental discipline Marcus exercised daily"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "machiavellianism",
+        "title": "Machiavellian Realpolitik",
+        "type": "historical_idea",
+        "reason": "Machiavelli advises rulers to prioritize ruthlessness, deceit, and fear over Marcus's principled virtue."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "friedrich-nietzsche",
+    "slug": "friedrich-nietzsche",
+    "title": "Friedrich Nietzsche",
+    "type": "philosopher",
+    "hook": "WHAT IF SUFFERING IS NOT AN OBSTACLE, BUT THE ESSENTIAL RAW MATERIAL FOR GREATNESS?",
+    "short_description": "A revolutionary thinker who diagnosed modern nihilism and called on humanity to create higher values.",
+    "detailed_description": "Nietzsche foresaw the collapse of traditional religious certainty in the West (\"God is dead\") and warned that without replacement values, humanity would sink into passive nihilism. His solution was not despair, but radical life-affirmation: the Übermensch, Will to Power, and Amor Fati (loving one's fate without wishing a single second were different).",
+    "origin_context": "19th Century Germany & Switzerland (1844–1900), writing in intense lyrical aphorisms.",
+    "core_principles": [
+      "Amor Fati: Enthusiastic love of all life events, including pain and catastrophe.",
+      "Will to Power: The fundamental human drive toward self-mastery, growth, and creation.",
+      "Master vs Slave Morality: Questioning inherited moral doctrines born from resentment."
+    ],
+    "everyday_example": "Viewing a grueling career failure or painful breakup not as an unfair tragedy, but as the necessary crucible that toughens your character and inspires your greatest creative work.",
+    "background_style": "alpine_abyss",
+    "key_people": [
+      {
+        "name": "Friedrich Nietzsche",
+        "role": "Philosopher, Poet & Philologist",
+        "era": "1844–1900",
+        "quote": "What does not kill me makes me stronger."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "existentialism",
+        "title": "Existentialism",
+        "type": "philosophy",
+        "reason": "Nietzsche laid the intellectual groundwork for existentialist self-creation"
+      },
+      {
+        "id": "amor-fati",
+        "title": "Amor Fati",
+        "type": "concept",
+        "reason": "Nietzsche's ultimate formula for human greatness"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "utilitarianism",
+        "title": "Utilitarianism",
+        "type": "philosophy",
+        "reason": "Nietzsche despised utilitarianism for seeking merely \"comfortable happiness\" like cattle rather than creative excellence."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "albert-camus",
+    "slug": "albert-camus",
+    "title": "Albert Camus",
+    "type": "philosopher",
+    "hook": "CAN ONE EMBRACE SUNSHINE, SEA, AND LAUGHTER IN A WORLD WITHOUT GOD OR DESTINY?",
+    "short_description": "The Nobel prize-winning thinker who turned the absurdity of life into a passionate manifesto for freedom and rebellion.",
+    "detailed_description": "Born into poverty in Algeria, Camus was an essayist, journalist, and French Resistance editor. He refused to join traditional political dogmas or religious faiths. Instead, he argued that recognizing life's lack of cosmic purpose is the beginning of true freedom: when you realize there is no afterlife or destiny, every minute in the sun becomes immensely precious.",
+    "origin_context": "Algeria & France (1913–1960), awarded the Nobel Prize in Literature in 1957.",
+    "core_principles": [
+      "The Myth of Sisyphus: The struggle toward the heights is enough to fill a human heart.",
+      "The Rebel: Resisting tyranny without becoming a tyrant yourself.",
+      "Mediterranean Sensuality: Finding profound meaning in physical existence, friendship, and art."
+    ],
+    "everyday_example": "Refusing to waste your youth waiting for a future retirement paradise; choosing instead to work with honesty, swim in the sea, and love deeply today without illusions.",
+    "background_style": "mediterranean_dusk",
+    "key_people": [
+      {
+        "name": "Albert Camus",
+        "role": "Philosopher, Author & Resistance Editor",
+        "era": "1913–1960",
+        "quote": "In the midst of winter, I found there was, within me, an invincible summer."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "absurdism",
+        "title": "Absurdism",
+        "type": "philosophy",
+        "reason": "The philosophy Camus created and articulated throughout his life"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "existentialism",
+        "title": "Existentialism",
+        "type": "philosophy",
+        "reason": "Camus famously rejected the label of Existentialist, arguing Sartre's system had become its own rigid political dogma."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "diogenes",
+    "slug": "diogenes",
+    "title": "Diogenes of Sinope",
+    "type": "philosopher",
+    "hook": "WHAT HAPPENS WHEN A MAN LIVES IN A WINE BARREL AND LAUGHS AT KINGS?",
+    "short_description": "The original radical philosopher who owned only a wooden cloak and proved that wisdom requires zero luxury.",
+    "detailed_description": "Diogenes took philosophy out of lecture halls into the marketplace. He slept in a large ceramic storage jar, discarded his only wooden drinking bowl when he saw a child drinking with cupped hands, and carried a lantern in broad daylight looking for \"an honest human\". He exposed the hypocrisy of Athens through razor-sharp wit and absolute fearlessness.",
+    "origin_context": "Ancient Greece (412–323 BC), exile from Sinope who made Athens and Corinth his stage.",
+    "core_principles": [
+      "Radical Self-Sufficiency: Needing almost nothing makes you untouchable by tyrants.",
+      "Shedding Artificial Conventions: Social status, royal titles, and polite pretenses are illusions.",
+      "Deeds Over Words: Practicing philosophy through bodily actions rather than abstract books."
+    ],
+    "everyday_example": "When people try to shame you into buying status symbols to look wealthy, smiling contentedly in your simple clothes and asking them why they work 80 hours a week to impress people they don't like.",
+    "background_style": "diogenes_barrel",
+    "key_people": [
+      {
+        "name": "Diogenes of Sinope",
+        "role": "Cynic Sage",
+        "era": "412–323 BC",
+        "quote": "Plato defined man as a featherless biped. Diogenes plucked a chicken and brought it into the academy: Behold, Plato's man!"
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "cynicism",
+        "title": "Ancient Cynicism",
+        "type": "philosophy",
+        "reason": "The school of thought founded on Diogenes' fearless way of life"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "epicureanism",
+        "title": "Epicureanism",
+        "type": "philosophy",
+        "reason": "Epicurus preferred polite, peaceful garden retreats, while Diogenes chose provocative public defiance."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "simulation-hypothesis",
+    "slug": "simulation-hypothesis",
+    "title": "The Simulation Hypothesis",
+    "type": "scientific_idea",
+    "hook": "WHAT IS THE MATHEMATICAL PROBABILITY THAT WE ARE LIVING INSIDE A COMPUTER SIMULATION?",
+    "short_description": "The argument that advanced civilizations would run countless ancestor simulations, making it probable we live in one.",
+    "detailed_description": "Philosopher Nick Bostrom established a rigorous trilemma: Either 1) human civilizations almost always go extinct before technological maturity; 2) advanced post-human species lose all interest in running ancestor simulations; or 3) we are almost certainly living in a computer simulation right now. Because simulated minds would vastly outnumber biological minds, the odds favor option 3.",
+    "origin_context": "Formally proposed by Oxford philosopher Nick Bostrom in 2003 in his paper \"Are You Living in a Computer Simulation?\".",
+    "core_principles": [
+      "Bostrom's Trilemma: At least one of the three propositions must be true.",
+      "Computational Substrate Independence: Consciousness emerges from information processing, regardless of carbon or silicon.",
+      "Pixelation of Physics: Planck length and speed-of-light limits as rendering constraints."
+    ],
+    "everyday_example": "Considering video games: from Pong 50 years ago to photorealistic VR worlds today. In another 1,000 years, simulated worlds will feature conscious AI agents indistinguishable from physical reality.",
+    "background_style": "matrix_digital",
+    "key_people": [
+      {
+        "name": "Nick Bostrom",
+        "role": "Swedish Philosopher at Oxford University",
+        "era": "1973–Present",
+        "quote": "Because they would run many millions of simulations, simulated inhabitants would outnumber real ancestors."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "experience-machine",
+        "title": "The Experience Machine",
+        "type": "thought_experiment",
+        "reason": "Nozick's earlier philosophical inquiry into artificial reality"
+      },
+      {
+        "id": "fermi-paradox",
+        "title": "The Fermi Paradox",
+        "type": "paradox",
+        "reason": "Simulation parameters might explain why we observe no other galactic civilizations"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "existentialism",
+        "title": "Existentialism",
+        "type": "philosophy",
+        "reason": "Existentialism grounds meaning in our immediate, direct bodily experience of reality."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "quantum-superposition",
+    "slug": "quantum-superposition",
+    "title": "Quantum Superposition",
+    "type": "scientific_idea",
+    "hook": "CAN A PARTICLE SIMULTANEOUSLY EXIST IN MULTIPLE MUTUALLY EXCLUSIVE STATES?",
+    "short_description": "A fundamental principle of quantum physics where a system exists in all possible states until it is observed.",
+    "detailed_description": "At the subatomic scale, particles such as electrons or photons do not possess single definite positions or states. Instead, their properties are described by a probability wave (wave function) encompassing all possible states simultaneously. Only when a measurement occurs does the wave function \"collapse\" into a single definite outcome.",
+    "origin_context": "Developed during the 1920s by Niels Bohr, Werner Heisenberg, Erwin Schrödinger, and Max Born.",
+    "core_principles": [
+      "Wave-Particle Duality: Matter behaves as both localized particles and spreading probability waves.",
+      "The Measurement Problem: What constitutes an \"observer\" that collapses the wave function?",
+      "Quantum Computing: Utilizing superposition (qubits) to perform calculations exponentially faster."
+    ],
+    "everyday_example": "A coin spinning rapidly on a table is neither heads nor tails while in motion; it holds the potential for both until you slap your hand down to measure it.",
+    "background_style": "quantum_wave",
+    "key_people": [
+      {
+        "name": "Erwin Schrödinger",
+        "role": "Austrian Physicist & Nobel Laureate",
+        "era": "1887–1961",
+        "quote": "Formulated the Schrödinger wave equation and the famous Cat thought experiment."
+      },
+      {
+        "name": "Niels Bohr",
+        "role": "Danish Physicist",
+        "era": "1885–1962",
+        "quote": "If quantum mechanics hasn't profoundly shocked you, you haven't understood it yet."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "ship-of-theseus",
+        "title": "Ship of Theseus",
+        "type": "paradox",
+        "reason": "Parallels the fundamental mystery of how physical identity persists"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "determinism",
+        "title": "Determinism",
+        "type": "scientific_idea",
+        "reason": "Classical determinism (Laplacian universe) asserts that every particle has exact, knowable, non-probabilistic trajectories."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "determinism",
+    "slug": "determinism",
+    "title": "Determinism",
+    "type": "scientific_idea",
+    "hook": "IF EVERY EVENT IS CAUSED BY A PRIOR PHYSICAL STATE, IS FREE WILL AN ILLUSION?",
+    "short_description": "The philosophical and scientific thesis that every event, including human choice, is determined by prior causes and laws of nature.",
+    "detailed_description": "Determinism states that the universe is governed by unbroken laws of physics. If an omniscient intellect (Laplace's Demon) knew the precise position and momentum of every atom in the universe at any single moment, it could calculate the entire past and future with absolute certainty. This poses profound questions for moral responsibility and legal culpability.",
+    "origin_context": "Pioneered by Ancient Greek atomists (Democritus) and solidified in Newtonian classical mechanics in the 17th–18th centuries.",
+    "core_principles": [
+      "Principle of Sufficient Reason: Everything that happens has an antecedent cause.",
+      "Laplace's Demon: The theoretical predictability of the physical cosmos.",
+      "Compatibilism vs Incompatibilism: Debate over whether moral agency can coexist with a deterministic universe."
+    ],
+    "everyday_example": "A row of falling dominoes. The 100th domino does not \"decide\" to fall; its fall was guaranteed the moment the first domino was tipped.",
+    "background_style": "clockwork_gears",
+    "key_people": [
+      {
+        "name": "Pierre-Simon Laplace",
+        "role": "French Mathematician & Astronomer",
+        "era": "1749–1827",
+        "quote": "We may regard the present state of the universe as the effect of its past and the cause of its future."
+      },
+      {
+        "name": "Baruch Spinoza",
+        "role": "Dutch-Jewish Philosopher",
+        "era": "1632–1677",
+        "quote": "Men think themselves free because they are conscious of their volitions, but ignorant of the causes that determine them."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "quantum-superposition",
+        "title": "Quantum Superposition",
+        "type": "scientific_idea",
+        "reason": "Introduces fundamental quantum indeterminacy into deterministic physics"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "existentialism",
+        "title": "Existentialism",
+        "type": "philosophy",
+        "reason": "Existentialism asserts radical free will: we are absolute authors of our choices and responsible for our lives."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "tragedy-of-the-commons",
+    "slug": "tragedy-of-the-commons",
+    "title": "The Tragedy of the Commons",
+    "type": "historical_idea",
+    "hook": "WHY DO INDIVIDUAL RATIONAL DECISIONS LEAD TO COLLECTIVE RUIN?",
+    "short_description": "An economic concept where individual users acting independently according to self-interest deplete a shared resource.",
+    "detailed_description": "Imagine a shared pasture open to all herdsmen. It is rational for each herdsman to add another cow to his herd, because he gains 100% of the profit from the cow while the grazing damage is shared equally by everyone. As every herdsman makes this rational calculation, the entire pasture is overgrazed and destroyed, ruining everyone.",
+    "origin_context": "Described by William Forster Lloyd in 1833 and popularized by ecologist Garrett Hardin in Science in 1968.",
+    "core_principles": [
+      "Shared Open-Access Resources: Lack of defined ownership or collective governance.",
+      "Individual Incentive vs Collective Good: Short-term gain creates long-term destruction.",
+      "Solutions: Elinor Ostrom's community governance rules, regulation, or property rights."
+    ],
+    "everyday_example": "Traffic gridlock on public highways during rush hour, overfishing in international oceans, or climate change emissions from burning fossil fuels.",
+    "background_style": "parchment_earth",
+    "key_people": [
+      {
+        "name": "Garrett Hardin",
+        "role": "American Ecologist & Author",
+        "era": "1915–2003",
+        "quote": "Ruin is the destination toward which all men rush, each pursuing his own best interest."
+      },
+      {
+        "name": "Elinor Ostrom",
+        "role": "Nobel Memorial Prize in Economic Sciences",
+        "era": "1933–2012",
+        "quote": "Demonstrated that local communities can successfully govern shared resources without centralized state control."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "the-great-filter",
+        "title": "The Great Filter",
+        "type": "historical_idea",
+        "reason": "A macro-civilizational version where resource depletion or nuclear tragedy ends civilizations"
+      },
+      {
+        "id": "utilitarianism",
+        "title": "Utilitarianism",
+        "type": "philosophy",
+        "reason": "Struggles with coordinating collective utility when individual incentives diverge"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "cynicism",
+        "title": "Ancient Cynicism",
+        "type": "philosophy",
+        "reason": "Cynics advocate radically shrinking personal consumption to zero so one never strains the commons."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "the-great-filter",
+    "slug": "the-great-filter",
+    "title": "The Great Filter",
+    "type": "historical_idea",
+    "hook": "IS THE GREATEST BARRIER TO HUMAN SURVIVAL IN OUR PAST, OR WAITING IN OUR FUTURE?",
+    "short_description": "The evolutionary barrier that prevents dead matter from evolving into an interstellar civilization.",
+    "detailed_description": "To solve the Fermi Paradox, economist Robin Hanson proposed that somewhere between non-living chemistry and an advanced galaxy-spanning civilization, there is an evolutionary barrier that is nearly impossible to cross (The Great Filter). If the Filter is behind us (e.g. abiogenesis was a 1-in-a-trillion fluke), humanity has a bright future. If the Filter is ahead of us (e.g. all civilizations destroy themselves with advanced tech), our doom is near.",
+    "origin_context": "Formulated by Robin Hanson in 1996 in his paper \"The Great Filter - Are We Almost Past It?\".",
+    "core_principles": [
+      "Nine Evolutionary Steps: From habitable planets, reproductive molecules, and complex cells to tool-use and colonization.",
+      "The Grim Discovery: Finding complex alien life (like fossils on Mars) would be terrible news, suggesting the Filter is ahead of us.",
+      "Technological Existential Risks: AI, engineered bioweapons, and nuclear annihilation as candidate future filters."
+    ],
+    "everyday_example": "Observing that billions of acorns fall from oak trees every autumn, but only one in ten million ever survives insects, drought, and shade to grow into a mature oak tree.",
+    "background_style": "filter_cosmic",
+    "key_people": [
+      {
+        "name": "Robin Hanson",
+        "role": "Associate Professor of Economics at George Mason University",
+        "era": "1959–Present",
+        "quote": "The silence of the night sky suggests that an evolutionary bottleneck is extremely tight."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "fermi-paradox",
+        "title": "The Fermi Paradox",
+        "type": "paradox",
+        "reason": "The Great Filter is the principal scientific framework proposed to explain Fermi's silence"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "simulation-hypothesis",
+        "title": "Simulation Hypothesis",
+        "type": "scientific_idea",
+        "reason": "Proposes that space is silent not because aliens died, but because the simulation only generated Earth."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "machiavellianism",
+    "slug": "machiavellianism",
+    "title": "Machiavellian Realpolitik",
+    "type": "historical_idea",
+    "hook": "IS IT BETTER FOR A LEADER TO BE LOVED OR FEARED?",
+    "short_description": "A pragmatic political philosophy separating statecraft from conventional morality, focusing on power as it is.",
+    "detailed_description": "Niccolò Machiavelli broke with centuries of idealistic political philosophy by studying human behavior as it actually occurs rather than how it ought to be. In \"The Prince\", he argued that a ruler must know how to use both the cunning of the fox and the ferocity of the lion to maintain stability, because people are generally fickle, deceitful, and self-interested.",
+    "origin_context": "Renaissance Florence, Italy (1513), written during Machiavelli's political exile.",
+    "core_principles": [
+      "Virtù vs Fortuna: A ruler must have the bold cunning to master turbulent fortune.",
+      "Better to be Feared than Loved: Love is held by a chain of obligation that men break when convenient; fear is held by dread of punishment.",
+      "The Ends Justify the Means: A stable state excuses actions that would be immoral in private life."
+    ],
+    "everyday_example": "A CEO undertaking painful corporate restructuring and layoffs in month one to guarantee company survival, rather than delaying out of sentimentality until the entire enterprise goes bankrupt.",
+    "background_style": "renaissance_court",
+    "key_people": [
+      {
+        "name": "Niccolò Machiavelli",
+        "role": "Florentine Diplomat, Historian & Writer",
+        "era": "1469–1527",
+        "quote": "Everyone sees what you appear to be, few experience what you really are."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "tragedy-of-the-commons",
+        "title": "The Tragedy of the Commons",
+        "type": "historical_idea",
+        "reason": "Both examine how unrestrained self-interest operates in institutional settings"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "marcus-aurelius",
+        "title": "Marcus Aurelius",
+        "type": "philosopher",
+        "reason": "Marcus governed the Roman Empire through moral virtue and philosophical duty rather than cynical manipulation."
+      },
+      {
+        "id": "deontology",
+        "title": "Kantian Deontology",
+        "type": "philosophy",
+        "reason": "Kant rejects calculating expediency and demands absolute adherence to ethical duty."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "amor-fati",
+    "slug": "amor-fati",
+    "title": "Amor Fati",
+    "type": "concept",
+    "hook": "WHAT IF YOU COULD NOT ONLY ENDURE YOUR WORST HARDSHIPS, BUT ACTUALLY LOVE THEM?",
+    "short_description": "A mindset of radical acceptance where one loves everything that happens in life, good and bad, as necessary.",
+    "detailed_description": "Amor Fati (Latin for \"love of fate\") is the psychological stance of not merely tolerating adversity, but embracing it with gratitude as an indispensable part of your existence. Rather than asking \"why did this happen to me?\" or wishing the past were different, one sees every triumph, heartbreak, and setback as essential fuel for personal growth.",
+    "origin_context": "Rooted in Stoic philosophy (Epictetus, Marcus Aurelius) and formulated as a central life doctrine by Friedrich Nietzsche.",
+    "core_principles": [
+      "Total Acceptance: Wanting nothing to be different, neither forward, nor backward, nor in all eternity.",
+      "Obstacle as Fuel: Transforming grief and loss into profound strength and empathy.",
+      "Eternal Recurrence Test: Would you be willing to relive every moment of your life over and over for eternity?"
+    ],
+    "everyday_example": "Looking back on a painful startup failure from 5 years ago and realizing that without that specific failure, you would never have developed the resilience, skills, or humility that made your current success possible.",
+    "background_style": "golden_sunburst",
+    "key_people": [
+      {
+        "name": "Friedrich Nietzsche",
+        "role": "German Philosopher",
+        "era": "1844–1900",
+        "quote": "My formula for greatness in a human being is amor fati: that one wants nothing to be different."
+      },
+      {
+        "name": "Marcus Aurelius",
+        "role": "Roman Emperor",
+        "era": "121–180 AD",
+        "quote": "A blazing fire makes flame and brightness out of everything that is thrown into it."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "stoicism",
+        "title": "Stoicism",
+        "type": "philosophy",
+        "reason": "The ancient foundation of accepting fate with dignity"
+      },
+      {
+        "id": "friedrich-nietzsche",
+        "title": "Friedrich Nietzsche",
+        "type": "philosopher",
+        "reason": "The thinker who elevated Amor Fati into the supreme metric of psychological greatness"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "existentialism",
+        "title": "Existentialism",
+        "type": "philosophy",
+        "reason": "Existentialism emphasizes active defiance and changing your future through choices rather than fatalistic love of circumstances."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "confirmation-bias",
+    "slug": "confirmation-bias",
+    "title": "Confirmation Bias",
+    "type": "concept",
+    "hook": "WHY DO WE REMEMBER THE TIMES OUR HUNCH WAS RIGHT, AND CONVENIENTLY FORGET WHEN IT WAS WRONG?",
+    "short_description": "The cognitive tendency to search for, interpret, and recall information in a way that confirms prior beliefs.",
+    "detailed_description": "Confirmation bias is one of the most pervasive mental shortcuts in human cognition. Once an individual forms a hypothesis or emotional belief, their brain acts like a biased lawyer rather than an impartial scientist: it eagerly catalogues supporting evidence while ignoring or discrediting contradictory facts.",
+    "origin_context": "Observed by Thucydides and Francis Bacon, and empirically demonstrated by psychologist Peter Wason in 1960.",
+    "core_principles": [
+      "Selective Exposure: Only following news outlets or influencers who agree with you.",
+      "Biased Interpretation: Interpreting ambiguous evidence as definitive proof of your stance.",
+      "Selective Recall: Remembering coincidences that fit your theory and forgetting counterexamples."
+    ],
+    "everyday_example": "Believing in horoscopes. When your horoscope says \"you will face a financial decision today\" and you buy a $4 coffee, you think \"wow, it was right!\", ignoring the 20 times the prediction was completely false.",
+    "background_style": "bias_lens",
+    "key_people": [
+      {
+        "name": "Peter Wason",
+        "role": "British Cognitive Psychologist",
+        "era": "1924–2003",
+        "quote": "Designed the landmark 2-4-6 rule discovery and 4-card selection tasks."
+      },
+      {
+        "name": "Francis Bacon",
+        "role": "Philosopher & Father of the Scientific Method",
+        "era": "1561–1626",
+        "quote": "The human understanding when it has once adopted an opinion draws all things else to support and agree with it."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "cognitive-dissonance",
+        "title": "Cognitive Dissonance",
+        "type": "concept",
+        "reason": "The underlying discomfort that drives us to use confirmation bias as a shield"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "socratic-irony",
+        "title": "Socratic Method & Intellectual Humility",
+        "type": "concept",
+        "reason": "The deliberate method of rigorously questioning your own assumptions to uncover contradictions."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "socratic-irony",
+    "slug": "socratic-irony",
+    "title": "The Socratic Method",
+    "type": "concept",
+    "hook": "CAN ASKING THE RIGHT QUESTIONS DISPROVE WHAT EVERYONE THINKS IS COMMON SENSE?",
+    "short_description": "A form of cooperative argumentative dialogue that stimulates critical thinking and exposes false certainties.",
+    "detailed_description": "Socrates feigned ignorance (\"I know that I know nothing\") and asked seemingly simple questions to the arrogant scholars of Athens about justice, courage, or piety. Through step-by-step questioning (elenchus), he demonstrated that their confident definitions were riddled with self-contradictions, opening the door to genuine wisdom.",
+    "origin_context": "Athens, 5th Century BC, immortalized in the dialogues of Plato.",
+    "core_principles": [
+      "Intellectual Humility: Recognizing the limits of one's own understanding.",
+      "Elenchus (Cross-Examination): Testing definitions by looking for counterexamples.",
+      "Aporia: The state of productive confusion that precedes real learning."
+    ],
+    "everyday_example": "Instead of aggressively arguing with a colleague holding an extreme opinion, you politely ask: \"Help me understand: what would an example look like where that rule fails?\" letting them discover the flaw themselves.",
+    "background_style": "athenian_agora",
+    "key_people": [
+      {
+        "name": "Socrates",
+        "role": "Classical Greek Athenian Philosopher",
+        "era": "470–399 BC",
+        "quote": "The unexamined life is not worth living."
+      },
+      {
+        "name": "Plato",
+        "role": "Student of Socrates & Founder of the Academy",
+        "era": "428–348 BC",
+        "quote": "Recorded Socrates' dialogues for posterity."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "cynicism",
+        "title": "Ancient Cynicism",
+        "type": "philosophy",
+        "reason": "Direct philosophical descendants of Socrates who took his public questioning to the streets"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "confirmation-bias",
+        "title": "Confirmation Bias",
+        "type": "concept",
+        "reason": "The mental trap the Socratic method is specifically designed to dismantle."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "wabi-sabi",
+    "slug": "wabi-sabi",
+    "title": "Wabi-Sabi",
+    "type": "philosophy",
+    "hook": "WHAT IF IMPERFECTION, ASYMMETRY, AND AGE ARE THE TRUEST FORMS OF BEAUTY?",
+    "short_description": "A traditional Japanese aesthetic and worldview centered on the acceptance of transience and imperfection.",
+    "detailed_description": "Rooted in Zen Buddhism and Taoism, Wabi-Sabi finds deep aesthetic and spiritual beauty in things that are flawed, weathered, cracked, and temporary. Instead of striving for sterile symmetry and eternal youth, it cherishes the patina of aged wood, cracked ceramics mended with gold (Kintsugi), and the fleeting blossom of cherry trees.",
+    "origin_context": "Developed in Medieval Japan (15th–16th Century) through the Japanese Tea Ceremony (Chado) popularized by Sen no Rikyu.",
+    "core_principles": [
+      "Nothing lasts, nothing is finished, nothing is perfect.",
+      "Kintsugi: Mending broken pottery with gold lacquer, celebrating the fracture rather than hiding it.",
+      "Mono no Aware: A gentle, bittersweet empathy toward the transience of all living things."
+    ],
+    "everyday_example": "Appreciating the laugh lines around your eyes and the scratches on an old wooden dining table where family gathered for 20 years, rather than replacing it with plastic veneer.",
+    "background_style": "wabi_sabi_ceramics",
+    "key_people": [
+      {
+        "name": "Sen no Rikyu",
+        "role": "Japanese Tea Master",
+        "era": "1522–1591",
+        "quote": "Tea is nothing other than this: Heat water, prepare tea, drink it with a calm heart."
+      }
+    ],
+    "related_discoveries": [
+      {
+        "id": "taoism",
+        "title": "Taoism (Daoism)",
+        "type": "philosophy",
+        "reason": "The foundational Eastern philosophy celebrating natural, uncarved simplicity"
+      }
+    ],
+    "contrasting_discoveries": [
+      {
+        "id": "rationalism",
+        "title": "Rationalism",
+        "type": "philosophy",
+        "reason": "Rationalist aesthetics demand mathematical perfection, symmetry, and geometric exactness."
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "id": "allegory-of-the-cave",
+    "slug": "allegory-of-the-cave",
+    "title": "Plato's Allegory of the Cave",
+    "type": "thought_experiment",
+    "hook": "WHAT IF EVERYTHING YOU SEE IS ONLY A SHADOW ON A WALL?",
+    "short_description": "A foundational allegory examining human ignorance, cognitive blinders, and the painful journey toward objective truth.",
+    "detailed_description": "Prisoners are chained inside a dark cave from childhood, facing a wall where shadows of puppets are cast by a fire behind them. They believe these shadows are absolute reality. When one prisoner escapes into the sunlight, the blinding glare hurts his eyes, but he gradually discovers the sun as the true source of all illumination. When he returns to free the others, they ridicule his disorientation and threaten to kill him.",
+    "origin_context": "Written by Plato in Book VII of The Republic, around 375 BC.",
+    "core_principles": [
+      "The Illusion of Senses: Empirical appearances can deceive us into mistaking surface shadows for fundamental reality.",
+      "The Pain of Awakening: True philosophical education requires uncomfortable disillusionment.",
+      "The Philosopher's Burden: Those who glimpse objective truth carry an ethical obligation to return and enlighten others."
+    ],
+    "everyday_example": "Living inside a curated social media algorithm that confirms your biases every day until you step outside and discover that reality is vastly more nuanced.",
+    "background_style": "indigo",
+    "key_people": [
+      {
+        "name": "Plato",
+        "role": "Classical Greek Philosopher",
+        "era": "428-348 BC",
+        "quote": "The unexamined life is not worth living."
+      },
+      {
+        "name": "Socrates",
+        "role": "Teacher & Protagonist",
+        "era": "470-399 BC",
+        "quote": "I know that I know nothing."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in thought experiment worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "chinese-room",
+    "slug": "chinese-room",
+    "title": "The Chinese Room Argument",
+    "type": "thought_experiment",
+    "hook": "CAN A SYSTEM THAT SPEAKS FLAWLESSLY EVER TRULY UNDERSTAND WHAT IT SAYS?",
+    "short_description": "John Searle's classic thought experiment distinguishing syntax (rule-following) from semantics (genuine comprehension).",
+    "detailed_description": "Imagine an English speaker locked in a room with a comprehensive rulebook for manipulating Chinese characters. Native speakers slide questions under the door; the person follows the look-up table, matches characters, and outputs perfect answers. To outsiders, the room appears fluent. Yet the occupant understands not a single word. Searle argues that computational algorithms manipulate symbols without conscious intentionality.",
+    "origin_context": "Formulated by philosopher John Searle in 1980 as a counter to strong Artificial Intelligence claims.",
+    "core_principles": [
+      "Syntax vs Semantics: Programmed symbolic manipulation does not constitute subjective understanding.",
+      "Simulation vs Duplication: Simulating mental activity in silicon is no more conscious than a digital weather model is wet.",
+      "The Mystery of Intentionality: Human consciousness possesses \"aboutness\" that formal mechanical rules fail to produce."
+    ],
+    "everyday_example": "Using automated autotranslate tools to compose an email in Japanese: the recipient reads fluid prose, while your own brain remains oblivious to the underlying meaning of each kanji.",
+    "background_style": "sage",
+    "key_people": [
+      {
+        "name": "John Searle",
+        "role": "American Philosopher of Mind",
+        "era": "1932-present",
+        "quote": "You cannot get semantics from syntax alone."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in thought experiment worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "brain-in-a-vat",
+    "slug": "brain-in-a-vat",
+    "title": "The Brain in a Vat",
+    "type": "thought_experiment",
+    "hook": "HOW DO YOU PROVE YOU ARE NOT A BRAIN FLOATING IN A SCIENTIST'S JAR?",
+    "short_description": "A modern formulation of Cartesian skepticism questioning whether sensory reality can ever be definitively verified.",
+    "detailed_description": "Imagine an evil mad scientist has removed your brain from your body, placed it into a nutrient-rich vat, and wired your neurons to a supercomputer that simulates all sight, sound, taste, and memories. You experience waking up, drinking coffee, and touching your screen. How can you be certain from within your subjective sensations that your external body exists?",
+    "origin_context": "Popularized by Hilary Putnam in 1981, building on René Descartes' 1641 \"Evil Demon\" hypothesis.",
+    "core_principles": [
+      "Radical Epistemological Skepticism: Direct sensory experience cannot logically guarantee the existence of an external physical world.",
+      "Semantic Externalism: Putnam argued that words only refer to things in the causal history of the speaker, challenging total skepticism.",
+      "The Foundation of Modern Simulation Theory: The direct philosophical progenitor of The Matrix and contemporary VR inquiries."
+    ],
+    "everyday_example": "Waking up from a dream so intensely vivid that for several seconds you reach out to feel the bedposts to confirm whether you have genuinely returned to wakefulness.",
+    "background_style": "cosmic",
+    "key_people": [
+      {
+        "name": "Hilary Putnam",
+        "role": "American Philosopher",
+        "era": "1926-2016",
+        "quote": "The mind does not simply copy a world that has already provided its own description."
+      },
+      {
+        "name": "René Descartes",
+        "role": "Father of Modern Philosophy",
+        "era": "1596-1650",
+        "quote": "I think, therefore I am."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in thought experiment worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "schrodingers-cat",
+    "slug": "schrodingers-cat",
+    "title": "Schrödinger's Cat Paradox",
+    "type": "thought_experiment",
+    "hook": "CAN A CAT BE SIMULTANEOUSLY ALIVE AND DEAD UNTIL SOMEONE LOOKS?",
+    "short_description": "A famous thought experiment exposing the counterintuitive absurdity of quantum superposition when scaled to macro reality.",
+    "detailed_description": "A cat is sealed in a steel chamber with a Geiger counter, a tiny bit of radioactive substance, a vial of poison, and a hammer. If a single atom decays, the hammer breaks the flask, killing the cat. If not, the cat lives. According to the Copenhagen interpretation of quantum mechanics, before observation occurs, the atom exists in a superposition of both decayed and undecayed states—meaning the cat must be both alive and dead at the same time.",
+    "origin_context": "Conceived by physicist Erwin Schrödinger in 1935 in critique of the Copenhagen interpretation.",
+    "core_principles": [
+      "Superposition Dilemma: Quantum particles can occupy multiple contradictory states until measured.",
+      "The Measurement Problem: Where does the quantum realm of probabilities end and macroscopic classical reality begin?",
+      "Observer Effect: The act of inquiry cannot be completely separated from the reality being measured."
+    ],
+    "everyday_example": "Waiting for exam results sealed in an envelope: mentally, you toggle between passing and failing until the physical seal is broken.",
+    "background_style": "indigo",
+    "key_people": [
+      {
+        "name": "Erwin Schrödinger",
+        "role": "Nobel Laureate Physicist",
+        "era": "1887-1961",
+        "quote": "The task is not so much to see what no one has yet seen; but to think what nobody has yet thought, about that which everybody sees."
+      },
+      {
+        "name": "Niels Bohr",
+        "role": "Quantum Physicist",
+        "era": "1885-1962",
+        "quote": "Those who are not shocked when they first come across quantum theory cannot possibly have understood it."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in thought experiment worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "pascals-wager",
+    "slug": "pascals-wager",
+    "title": "Pascal's Wager",
+    "type": "philosophy",
+    "hook": "WHAT IS THE RATIONAL GAMBLE WHEN INFINITE STAKES ARE ON THE TABLE?",
+    "short_description": "The pioneering application of decision theory and expected utility to existential belief.",
+    "detailed_description": "Blaise Pascal argued that human reason cannot prove or disprove the existence of God. However, living your life is an unavoidable wager: you must bet your conduct. If you bet on God and He exists, your gain is infinite (eternal salvation); if He does not exist, your loss is finite (a few earthly pleasures). If you bet against God and He exists, your loss is infinite. Therefore, the rational choice by expected utility is to live as though God exists.",
+    "origin_context": "Written by Blaise Pascal in his posthumous 1670 collection Pensées.",
+    "core_principles": [
+      "Expected Value in Uncertainty: Weigh probability multiplied by the magnitude of the consequences.",
+      "Finite Sacrifice vs Infinite Consequence: When potential downside or upside is infinite, finite costs become mathematically negligible.",
+      "The Inevitability of Choosing: Inaction in life is itself an active bet."
+    ],
+    "everyday_example": "Wearing a seatbelt on every drive: the probability of a catastrophic collision today is microscopic, but the catastrophic cost is so enormous that the minor inconvenience of buckling up is mathematically indisputable.",
+    "background_style": "terracotta",
+    "key_people": [
+      {
+        "name": "Blaise Pascal",
+        "role": "French Mathematician & Philosopher",
+        "era": "1623-1662",
+        "quote": "The heart has its reasons of which reason knows nothing."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in philosophy worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "ring-of-gyges",
+    "slug": "ring-of-gyges",
+    "title": "The Ring of Gyges",
+    "type": "thought_experiment",
+    "hook": "IF YOU BECAME COMPLETELY INVISIBLE, WOULD YOU STILL BE GOOD?",
+    "short_description": "Glaucon's moral dilemma testing whether human virtue is an innate good or merely social fear of consequence.",
+    "detailed_description": "Gyges, a humble shepherd, discovers a gold ring inside a chasm. When he turns the stone inward, he becomes entirely invisible. Realizing he can act without consequence, he seduces the queen, murders the king, and seizes the throne. Glaucon challenges Socrates: give one ring to a just man and one to an unjust man. Would either continue to act virtuously if all social shame and legal punishment vanished?",
+    "origin_context": "Presented by Glaucon in Book II of Plato's Republic (c. 375 BC).",
+    "core_principles": [
+      "External Sanctions vs Internal Virtue: Is morality an intrinsic harmony of the soul or a defensive contract against mutual harm?",
+      "The Test of Anonymity: True character is revealed strictly in the absence of accountability.",
+      "The Psychological Appeal of Impunity: Power without visibility tests the boundary of human self-discipline."
+    ],
+    "everyday_example": "Leaving a store when the self-checkout scanner glitches and leaves a $100 item unbilled: do you quietly walk out when no cameras or alarms are watching, or do you notify the cashier?",
+    "background_style": "ochre",
+    "key_people": [
+      {
+        "name": "Plato",
+        "role": "Philosopher",
+        "era": "428-348 BC",
+        "quote": "The measure of a man is what he does with power."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in thought experiment worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "achilles-and-the-tortoise",
+    "slug": "achilles-and-the-tortoise",
+    "title": "Achilles and the Tortoise",
+    "type": "paradox",
+    "hook": "HOW CAN THE FASTEST RUNNER IN HISTORY NEVER OVERTAKE A SLOW TORTOISE?",
+    "short_description": "Zeno of Elea's paradox demonstrating the confounding nature of infinite divisibility in physical space.",
+    "detailed_description": "Achilles races a tortoise and grants it a 100-meter head start. To catch the tortoise, Achilles must first run to the point where the tortoise started (100m). By the time he reaches that spot, the tortoise has moved forward by 10 meters. Achilles then covers that 10 meters, but the tortoise has crept ahead another meter. Since space can be divided into infinite sub-intervals, Achilles must complete an infinite series of tasks, meaning he can never overtake the tortoise.",
+    "origin_context": "Formulated by Zeno of Elea around 450 BC to defend Parmenides' theory that motion is an illusion.",
+    "core_principles": [
+      "The Puzzle of the Continuum: How can continuous motion exist if space and time are infinitely divisible?",
+      "Sum of Infinite Series: Modern calculus solved the mechanical puzzle: an infinite geometric series can converge to a finite number.",
+      "The Tension Between Mathematics and Reality: Demonstrates that logical formalisms can produce absurdities if physical limits are ignored."
+    ],
+    "everyday_example": "Procrastinating on finishing a project by endlessly refining smaller and smaller 1% details, convincing yourself you are moving forward while never actually crossing the finish line.",
+    "background_style": "indigo",
+    "key_people": [
+      {
+        "name": "Zeno of Elea",
+        "role": "Pre-Socratic Greek Philosopher",
+        "era": "495-430 BC",
+        "quote": "That which is in locomotion must arrive at the half-way stage before it arrives at the goal."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in paradox worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "bootstrap-paradox",
+    "slug": "bootstrap-paradox",
+    "title": "The Bootstrap Paradox",
+    "type": "paradox",
+    "hook": "IF YOU TRAVEL BACK IN TIME WITH SHAKESPEARE'S PLAYS, WHO ACTUALLY WROTE THEM?",
+    "short_description": "A causal loop paradox in which information or an object exists without ever having been created.",
+    "detailed_description": "A time traveler buys a copy of Hamlet in a bookstore, travels back to 1600 London, and hands the book to a young William Shakespeare, who copies it word-for-word and publishes it. The book survives through the centuries, until the time traveler buys it in the future. Who originated Hamlet? The information exists in an uncreated, self-sustaining temporal loop with no initial creator.",
+    "origin_context": "Coined from Robert Heinlein's 1941 sci-fi novella \"By His Bootstraps\".",
+    "core_principles": [
+      "Causal Loops: A closed chain of cause and effect where an event in the past is caused by an event in the future.",
+      "Ontological Vacuum: Information or matter existing without an ontological genesis or creative labor.",
+      "The Arrow of Causality: Challenges our fundamental assumption that every effect must have a prior, independent cause."
+    ],
+    "everyday_example": "Adopting a fashion trend solely because an algorithm predicts it will be popular next year, thereby making it popular and proving the prediction correct.",
+    "background_style": "cosmic",
+    "key_people": [
+      {
+        "name": "Robert A. Heinlein",
+        "role": "Science Fiction Author",
+        "era": "1907-1988",
+        "quote": "There are no answers, only cross-references."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in paradox worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "sorites-paradox",
+    "slug": "sorites-paradox",
+    "title": "The Sorites Paradox (Heap of Sand)",
+    "type": "paradox",
+    "hook": "AT WHAT EXACT GRAIN DOES A PILE OF SAND BECOME A HEAP?",
+    "short_description": "A classic paradox exploring the inherent vagueness of human language and categorical definitions.",
+    "detailed_description": "One grain of sand is not a heap. Adding one more grain does not make it a heap. If adding a single grain never turns a non-heap into a heap, then by induction, 1,000,000 grains cannot be a heap. Conversely, if you have a massive heap of sand and remove a single grain, it remains a heap. Removing one grain at a time, you are eventually left with one grain that must still be called a heap. Where does the boundary exist?",
+    "origin_context": "Attributed to Eubulides of Miletus in the 4th Century BC.",
+    "core_principles": [
+      "The Problem of Vague Predicates: Everyday concepts (baldness, wealth, youth) lack mathematically sharp boundary lines.",
+      "Fallacy of the Continuum: Just because there is a gradual spectrum does not mean there is no qualitative difference between extremes.",
+      "Fuzzy Logic in Human Reasoning: Language works through probabilistic prototypes rather than strict binary sets."
+    ],
+    "everyday_example": "Deciding when a friend has officially become rich, or when a person transition from healthy tired into clinical burnout: no single day or dollar marks the threshold.",
+    "background_style": "ochre",
+    "key_people": [
+      {
+        "name": "Eubulides of Miletus",
+        "role": "Greek Megarian Philosopher",
+        "era": "4th Century BC",
+        "quote": "If a man says he is lying, is what he says true or false?"
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in paradox worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "prisoners-dilemma",
+    "slug": "prisoners-dilemma",
+    "title": "The Prisoner's Dilemma",
+    "type": "concept",
+    "hook": "WHY DO TWO RATIONAL ACTORS ROUTINELY CHOOSE MUTUAL RUIN OVER COOPERATION?",
+    "short_description": "The cornerstone of modern game theory showing how individual rationality leads to collective failure.",
+    "detailed_description": "Two suspects are arrested and held in separate interrogation cells. If both stay silent, each serves 1 year. If one betrays the other while the second stays silent, the betrayer walks free and the silent one serves 5 years. If both betray each other, both serve 3 years. From each individual's standpoint, betraying is always the dominant self-interested strategy regardless of what the partner does. Consequently, both betray and serve 3 years, missing out on the mutually superior 1-year outcome.",
+    "origin_context": "Framed by Merrill Flood and Melvin Dresher at the RAND Corporation in 1950.",
+    "core_principles": [
+      "Nash Equilibrium Traps: Self-optimizing strategies often stabilize at sub-optimal collective outcomes.",
+      "The Value of Trust & Verification: Cooperation requires credible commitments, reputation systems, and repeated interactions.",
+      "Tit-for-Tat in Repeated Games: In iterated encounters, starting with cooperation and retaliating only against defection fosters mutual flourishing."
+    ],
+    "everyday_example": "Two rival tech companies each spending billions on predatory advertising: if both stopped, both would keep their profits; but neither dares stop lest the other take their market share.",
+    "background_style": "burgundy",
+    "key_people": [
+      {
+        "name": "John Nash",
+        "role": "Nobel Laureate Mathematician",
+        "era": "1928-2015",
+        "quote": "The best result will come from everyone in the group doing what's best for himself and the group."
+      },
+      {
+        "name": "Robert Axelrod",
+        "role": "Political Scientist",
+        "era": "1943-present",
+        "quote": "Mutual cooperation can emerge in a world of egoists without central control."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "invisible-hand",
+    "slug": "invisible-hand",
+    "title": "The Invisible Hand",
+    "type": "historical_idea",
+    "hook": "CAN PURSUING YOUR OWN INTEREST PRODUCE THE GREATEST GOOD FOR STRANGERS?",
+    "short_description": "Adam Smith's profound metaphor for how decentralized markets channel self-interest into social coordination.",
+    "detailed_description": "It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest. Without any central committee decreeing how much bread to bake, millions of independent tradesmen seeking profit accidentally create a coordinated supply chain that feeds entire cities. An \"invisible hand\" harmonizes individual ambitions into public wealth.",
+    "origin_context": "Introduced by Scottish moral philosopher Adam Smith in The Wealth of Nations (1776).",
+    "core_principles": [
+      "Decentralized Information Aggregation: Price mechanisms communicate scarcity, desire, and utility faster than any bureau.",
+      "Unintended Social Benefits: Self-interest under competitive rule of law incentivizes service to others.",
+      "Market Failure Boundaries: The invisible hand fails in the presence of monopolies, information asymmetry, and negative externalities."
+    ],
+    "everyday_example": "A baker waking up at 4:00 AM not out of saintly love for the neighborhood, but to earn a living—resulting in hot, fresh bread waiting for hundreds of commuters.",
+    "background_style": "terracotta",
+    "key_people": [
+      {
+        "name": "Adam Smith",
+        "role": "Scottish Enlightenment Philosopher",
+        "era": "1723-1790",
+        "quote": "By pursuing his own interest he frequently promotes that of the society more effectually than when he really intends to promote it."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in historical idea worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "dunning-kruger-effect",
+    "slug": "dunning-kruger-effect",
+    "title": "The Dunning-Kruger Effect",
+    "type": "concept",
+    "hook": "WHY ARE THE LEAST QUALIFIED PEOPLE CONSTANTLY THE MOST CONFIDENT?",
+    "short_description": "A cognitive bias where people with low ability in a domain drastically overestimate their competence.",
+    "detailed_description": "In 1999, psychologists David Dunning and Justin Kruger demonstrated that poor performers suffer a \"dual burden\": not only do they reach erroneous conclusions and make unfortunate choices, but their incompetence robs them of the metacognitive ability to realize that they are making mistakes. Conversely, true experts frequently underestimate their relative superiority, assuming tasks that are easy for them are easy for everyone.",
+    "origin_context": "Published in 1999 following a study of Cornell psychology students inspired by a bank robber who thought lemon juice made his face invisible.",
+    "core_principles": [
+      "Metacognitive Deficit: It takes expertise in a subject to accurately assess how much expertise you lack.",
+      "Mount Stupid to the Slope of Enlightenment: Initial superficial knowledge breeds hyper-confidence; deep study reveals overwhelming complexity.",
+      "Intellectual Humility: Genuine wisdom begins with an accurate map of one's own ignorance."
+    ],
+    "everyday_example": "Reading two viral tweets about epidemiology or macroeconomics and immediately feeling equipped to lecture university professors in comment sections.",
+    "background_style": "stone",
+    "key_people": [
+      {
+        "name": "David Dunning",
+        "role": "Social Psychologist",
+        "era": "1960-present",
+        "quote": "The skills you need to produce a right answer are the very same skills you need to recognize what a right answer is."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "survivorship-bias",
+    "slug": "survivorship-bias",
+    "title": "Survivorship Bias",
+    "type": "concept",
+    "hook": "ARE YOU STUDYING THE SUCCESSFUL OR MERELY THE VISIBLE SURVIVORS?",
+    "short_description": "The logical error of concentrating on people or things that passed a selection hurdle while overlooking those that failed.",
+    "detailed_description": "During World War II, the military analyzed returning bombers riddled with bullet holes to decide where to add armor. Officers proposed armoring the wings and fuselage where bullet holes were clustered. Statistician Abraham Wald realized the fatal flaw: they were only examining the planes that survived. The planes shot in the engines crashed and never made it home. The bullet holes in returning planes showed where an aircraft could take damage and still fly; armor needed to go where returning planes had NO holes.",
+    "origin_context": "Formulated by mathematician Abraham Wald at Columbia University's Statistical Research Group in 1943.",
+    "core_principles": [
+      "The Hidden Graveyard: What you cannot see is often vastly more informative than what survived.",
+      "False Blueprints for Success: Interviewing college dropout billionaires ignores the tens of thousands of college dropouts who went bankrupt.",
+      "Selection Filter Distortion: Looking at old architecture leads to believing \"they built things better back then,\" ignoring the millions of shoddy buildings that collapsed."
+    ],
+    "everyday_example": "Buying a book titled \"How I Became a Millionaire at 22\" that prescribes taking extreme risks, ignoring the 99% of people who followed the same advice and lost their savings.",
+    "background_style": "stone",
+    "key_people": [
+      {
+        "name": "Abraham Wald",
+        "role": "Hungarian Mathematician & Statistician",
+        "era": "1902-1950",
+        "quote": "The engine is where the armor belongs, because the planes that were hit there never returned."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "sunk-cost-fallacy",
+    "slug": "sunk-cost-fallacy",
+    "title": "The Sunk Cost Fallacy",
+    "type": "concept",
+    "hook": "WHY DO WE KEEP SINKING TIME INTO BAD DECISIONS JUST BECAUSE WE STARTED?",
+    "short_description": "The irrational inclination to continue an endeavor once an investment in money, effort, or time has been made.",
+    "detailed_description": "Traditional economics dictates that rational decision-making should be driven solely by future marginal benefits and future marginal costs. However, humans are emotionally loss-averse and hate \"wasting\" past outlays. We sit through terrible two-hour movies because we paid $18 for the ticket, or maintain hollow 5-year relationships because \"we have put in so much time already,\" compounding past losses with future misery.",
+    "origin_context": "Analyzed extensively by behavioral economists Amos Tversky, Daniel Kahneman, and Richard Thaler in the 1980s.",
+    "core_principles": [
+      "Irretrievable Outlays: Past investments cannot be recovered whether you quit or proceed; they are irrelevant to forward-looking choices.",
+      "Loss Aversion Trap: Quitting feels like admitting an irreversible loss, whereas persisting preserves the illusion of potential recovery.",
+      "Opportunity Cost Neglect: Every hour spent honoring past sunk costs steals an hour from rewarding future investments."
+    ],
+    "everyday_example": "Forcing yourself to finish eating a massive restaurant meal after you are already stuffed and nauseous, just so the food doesn't \"go to waste.\"",
+    "background_style": "rose",
+    "key_people": [
+      {
+        "name": "Richard Thaler",
+        "role": "Nobel Laureate Behavioral Economist",
+        "era": "1945-present",
+        "quote": "A sunk cost is money spent that you cannot get back. Ignore it."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "fundamental-attribution-error",
+    "slug": "fundamental-attribution-error",
+    "title": "The Fundamental Attribution Error",
+    "type": "concept",
+    "hook": "WHY ARE OTHERS FLAWED WHEN THEY FAIL, BUT WE ARE JUST VICTIMS OF CIRCUMSTANCE?",
+    "short_description": "The psychological tendency to explain other people's behavior by internal character rather than situational forces.",
+    "detailed_description": "When someone cuts you off in highway traffic, your immediate instinct is: \"What a reckless, selfish jerk!\" (internal personality attribution). When you cut someone off in traffic, your rationalization is: \"I have an emergency and my blind spot hid them\" (situational attribution). We judge others by their perceived character and ourselves by our context, creating massive relational friction.",
+    "origin_context": "Coined by psychologist Lee Ross in 1977 following experiments by Edward E. Jones and Victor Harris.",
+    "core_principles": [
+      "Actor-Observer Asymmetry: We have access to our own internal intentions and external stressors, but only see the visible actions of others.",
+      "Underestimating Contextual Pressure: Systemic environmental factors frequently overpower personal dispositions.",
+      "Charity of Interpretation: Giving strangers the benefit of the doubt dismantles chronic outrage."
+    ],
+    "everyday_example": "Assuming a coworker who missed a deadline is lazy, without knowing their child was admitted to the hospital the previous night.",
+    "background_style": "ocean",
+    "key_people": [
+      {
+        "name": "Lee Ross",
+        "role": "Stanford Social Psychologist",
+        "era": "1942-2021",
+        "quote": "People fail to take into account the power of social situations to influence behavior."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "active-nihilism",
+    "slug": "active-nihilism",
+    "title": "Active Nihilism",
+    "type": "philosophy",
+    "hook": "IF NOTHING HAS INTRINSIC MEANING, IS THAT AN ABYSS OR A BLANK CANVAS?",
+    "short_description": "Nietzsche's radical philosophy of transforming existential meaninglessness into ultimate creative freedom.",
+    "detailed_description": "Passive nihilism shrinks in despair when traditional religious, political, and metaphysical truths collapse, sinking into apathy and resignation. Nietzsche called for Active Nihilism: seeing the absence of cosmic purpose not as a defeat, but as an emancipating clean slate. If the universe provides no pre-packaged purpose, you are no longer a servant to someone else's dogmas; you are the sovereign creator of your own values.",
+    "origin_context": "Articulated by Friedrich Nietzsche in The Will to Power and Thus Spoke Zarathustra (1883-1885).",
+    "core_principles": [
+      "The Death of Metaphysical Crutches: Freedom requires letting go of promises of external rescue.",
+      "Creation over Resignation: Active destruction of inherited, hollow dogmas creates room for authentic self-determination.",
+      "The Will to Power: The fundamental driving force in life is self-overcoming, growth, and the creation of personal mastery."
+    ],
+    "everyday_example": "Realizing that society's scripted milestones (climbing the corporate ladder, buying status symbols) carry no cosmic mandate, and using that clarity to launch an unconventional creative life.",
+    "background_style": "burgundy",
+    "key_people": [
+      {
+        "name": "Friedrich Nietzsche",
+        "role": "German Cultural Critic & Philosopher",
+        "era": "1844-1900",
+        "quote": "He who has a why to live can bear almost any how."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in philosophy worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "virtue-ethics",
+    "slug": "virtue-ethics",
+    "title": "Aristotelian Virtue Ethics",
+    "type": "philosophy",
+    "hook": "WHAT IF BEING GOOD IS A MUSCLE DEVELOPED THROUGH PRACTICE, NOT A SET OF RULES?",
+    "short_description": "Aristotle's teleological ethics focused on building character and achieving human flourishing (Eudaimonia).",
+    "detailed_description": "While Utilitarians calculate consequences and Kantians obey rigid duties, Aristotle argued that ethics is about the character of the actor. Morality is not about following a rulebook; it is about cultivating virtues (excellences) through daily habituation. Virtue lies in the \"Golden Mean\"—the balanced sweet spot between extremes of excess and deficiency.",
+    "origin_context": "Laid out in Aristotle's Nicomachean Ethics in the 4th Century BC Athens.",
+    "core_principles": [
+      "The Golden Mean: Courage is the midpoint between cowardice (deficiency) and reckless foolhardiness (excess).",
+      "Habituation (Hexis): We become just by doing just acts; temperate by doing temperate acts.",
+      "Eudaimonia as the Chief End: The ultimate goal of human life is a flourishing soul expressing practical wisdom (phronesis)."
+    ],
+    "everyday_example": "Giving honest feedback to a friend: brutal cruelty is an excess of bluntness; flattering lies are a deficiency of honesty; true constructive compassion hits the golden mean.",
+    "background_style": "sage",
+    "key_people": [
+      {
+        "name": "Aristotle",
+        "role": "Polymath & Student of Plato",
+        "era": "384-322 BC",
+        "quote": "We are what we repeatedly do. Excellence, then, is not an act, but a habit."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in philosophy worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "anthropic-principle",
+    "slug": "anthropic-principle",
+    "title": "The Anthropic Principle",
+    "type": "scientific_idea",
+    "hook": "IS THE UNIVERSE FINE-TUNED FOR US, OR COULD WE ONLY EXIST IN ONE THAT IS?",
+    "short_description": "The cosmological principle that physical observations of the universe must be compatible with the conscious life that observes it.",
+    "detailed_description": "If the electromagnetic force, cosmological constant, or gravitational strength were altered by a fraction of a percent, stars would never have formed, carbon chemistry would be impossible, and no biological life could exist. Is the cosmos designed intentionally for humanity? The Anthropic Principle counters: in an infinite multiverse with random laws, conscious observers can only ever wake up and ask this question inside a rare universe with conditions that permitted them to emerge.",
+    "origin_context": "Introduced by theoretical astrophysicist Brandon Carter in 1973.",
+    "core_principles": [
+      "Observer Selection Effect: What we expect to observe must be restricted by the conditions necessary for our presence as observers.",
+      "Fine-Tuning Mystery: Fundamental physical constants fall into razor-thin bands conducive to organic chemistry.",
+      "Multiverse Hypothesis: Fine-tuning is naturally explained if our universe is one of trillions of randomly seeded cosmic bubbles."
+    ],
+    "everyday_example": "A puddle waking up and thinking, \"What a fascinating hole I find myself in; it fits me so neatly, it must have been designed especially for me!\"",
+    "background_style": "cosmic",
+    "key_people": [
+      {
+        "name": "Brandon Carter",
+        "role": "Theoretical Physicist",
+        "era": "1942-present",
+        "quote": "What we can expect to observe must be restricted by the conditions necessary for our presence as observers."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in scientific idea worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "entropy-arrow-of-time",
+    "slug": "entropy-arrow-of-time",
+    "title": "Entropy & The Arrow of Time",
+    "type": "scientific_idea",
+    "hook": "WHY DOES TIME ONLY EVER FLOW FORWARD, NEVER BACKWARD?",
+    "short_description": "The second law of thermodynamics: why disorder increases and creates the fundamental direction of time.",
+    "detailed_description": "Fundamental laws of physics (gravity, quantum mechanics) work identically forwards and backwards. So why can you stir milk into coffee, but never unstir it? Why do glasses shatter on the floor, but never assemble and leap back onto the table? The answer is statistical probability: there are astronomically more ways for atoms to be scrambled (high entropy) than ordered (low entropy). The unidirectional increase in entropy IS the arrow of time.",
+    "origin_context": "Formulated by Ludwig Boltzmann and Rudolf Clausius in the late 19th Century.",
+    "core_principles": [
+      "Statistical Inevitability: Order is extraordinarily rare; disorder is overwhelmingly probable.",
+      "The Cosmological Past Hypothesis: The universe began in an astonishingly low-entropy state at the Big Bang.",
+      "Life as Negative Entropy: Living organisms survive by exporting entropy into their surrounding environment."
+    ],
+    "everyday_example": "Leaving your room alone for three weeks: it naturally gathers dust, clutter, and disarray without any effort; restoring order requires intentional input of energy.",
+    "background_style": "terracotta",
+    "key_people": [
+      {
+        "name": "Ludwig Boltzmann",
+        "role": "Austrian Physicist & Statistician",
+        "era": "1844-1906",
+        "quote": "Available energy is the main object at stake in the struggle for existence."
+      },
+      {
+        "name": "Arthur Eddington",
+        "role": "Astrophysicist",
+        "era": "1882-1944",
+        "quote": "If your theory is found to be against the second law of thermodynamics, I can give you no hope."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in scientific idea worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "godels-incompleteness",
+    "slug": "godels-incompleteness",
+    "title": "Gödel's Incompleteness Theorems",
+    "type": "scientific_idea",
+    "hook": "CAN ANY SYSTEM OF TRUTH EVER PROVE EVERYTHING THAT IS TRUE?",
+    "short_description": "Kurt Gödel's 1931 mathematical proof that shattered the dream of a complete and consistent logical universe.",
+    "detailed_description": "In the early 20th century, mathematicians sought a unified set of axioms that could mechanically prove or disprove every mathematical statement. In 1931, 25-year-old Kurt Gödel proved mathematically that any consistent formal mathematical system powerful enough to do basic arithmetic must contain statements that are true, but fundamentally unprovable from within the system's own axioms.",
+    "origin_context": "Published by Kurt Gödel in 1931, dismantling David Hilbert's grand formalist program.",
+    "core_principles": [
+      "The Inherent Blind Spot of Logic: Truth is strictly larger than provability.",
+      "Limits of Self-Consistency: No axiomatic system can prove its own consistency from within itself without circularity.",
+      "Philosophical Epistemic Humility: Human reason and automated algorithms can never possess a closed, omniscient framework of reality."
+    ],
+    "everyday_example": "Attempting to understand a company's toxic culture purely from the internal employee handbook: the axioms of the handbook cannot document the unwritten norms governing the office.",
+    "background_style": "indigo",
+    "key_people": [
+      {
+        "name": "Kurt Gödel",
+        "role": "Mathematical Logician",
+        "era": "1906-1978",
+        "quote": "Either mathematics is too big for the human mind, or the human mind is more than a machine."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in scientific idea worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "broken-window-fallacy",
+    "slug": "broken-window-fallacy",
+    "title": "The Broken Window Fallacy",
+    "type": "historical_idea",
+    "hook": "DOES DESTRUCTION ACTUALLY STIMULATE THE ECONOMY?",
+    "short_description": "Frédéric Bastiat's parable exposing the unseen costs of destruction and government waste.",
+    "detailed_description": "A hooligan breaks a baker's shop window. Onlookers rationalize: \"At least it stimulates the economy! The baker will pay the glazier $50, the glazier will spend it on bread, and money will circulate.\" Bastiat explains the fallacy: they see only what is seen, and overlook what is not seen. The baker now has a window, but lost $50 he would have spent on a new pair of shoes. The community has a window and no shoes, rather than a window AND shoes. Destruction destroys capital; it never creates wealth.",
+    "origin_context": "Published by French economist Frédéric Bastiat in his 1850 essay \"That Which Is Seen, and That Which Is Not Seen\".",
+    "core_principles": [
+      "The Seen vs The Unseen: Good economics accounts for invisible lost opportunities, not just visible spending.",
+      "Destruction is Not Stimulus: Rebuilding broken assets only restores previous baselines while diverting resources from new progress.",
+      "Opportunity Cost Foundation: The true cost of any decision is the highest-value alternative forgone."
+    ],
+    "everyday_example": "Believing that a war or natural disaster is \"good for the economy\" because construction crews are hired to rebuild shattered towns.",
+    "background_style": "terracotta",
+    "key_people": [
+      {
+        "name": "Frédéric Bastiat",
+        "role": "French Classical Liberal Economist",
+        "era": "1801-1850",
+        "quote": "There is only one difference between a bad economist and a good one: the bad economist confines himself to the visible effect."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in historical idea worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "goodharts-law",
+    "slug": "goodharts-law",
+    "title": "Goodhart's Law",
+    "type": "concept",
+    "hook": "WHAT HAPPENS TO A MEASURE ONCE YOU TURN IT INTO A TARGET?",
+    "short_description": "The rule that when a measure becomes a target, it ceases to be a good measure.",
+    "detailed_description": "British economist Charles Goodhart formulated that any statistical regularity will tend to collapse once pressured for control purposes. When hospital performance is judged by wait times, ambulances are held in parking lots before being checked in. When software engineers are rewarded for lines of code, they write verbose, bloated spaghetti. When schools are judged on standardized test scores, teachers abandon deep education to teach only test-taking hacks.",
+    "origin_context": "Formulated by British economist Charles Goodhart in 1975 regarding monetary policy.",
+    "core_principles": [
+      "Incentive Distortions: Humans optimize for the metric rather than the underlying intent.",
+      "Perverse Gaming: Complex systems route around artificial bottlenecks, degrading holistic quality.",
+      "The Danger of Single-Metric Governance: Real excellence cannot be condensed into a single proxy number."
+    ],
+    "everyday_example": "Focusing entirely on your daily step count target on a smartwatch, so you shake your wrist while sitting on the couch to hit 10,000 steps.",
+    "background_style": "stone",
+    "key_people": [
+      {
+        "name": "Charles Goodhart",
+        "role": "British Economist",
+        "era": "1936-present",
+        "quote": "Any observed statistical regularity will tend to collapse once pressure is placed upon it for control purposes."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "occams-razor",
+    "slug": "occams-razor",
+    "title": "Occam's Razor",
+    "type": "concept",
+    "hook": "WHEN MULTIPLE THEORIES EXPLAIN A MYSTERY, WHICH ONE SHOULD YOU CHOOSE?",
+    "short_description": "The epistemic principle that entities should not be multiplied beyond necessity.",
+    "detailed_description": "When evaluating competing explanations for an event, the one requiring the fewest unproven assumptions is usually the most likely to be true. If you wake up and find milk spilled on your kitchen counter, it could be an elaborate covert burglary by cat burglars who left no fingerprints and stole nothing, or your pet cat knocked it over. Occam's razor pares away unnecessary conspiracies.",
+    "origin_context": "Attributed to 14th-century English Franciscan friar and philosopher William of Ockham.",
+    "core_principles": [
+      "Parsimony of Explanation: Choose hypotheses with fewer hidden variables.",
+      "Heuristic, Not Absolute Law: Simplicity indicates high initial probability, not guaranteed factual truth.",
+      "Antidote to Over-Fitting: Prevents constructing fragile, ad-hoc rationalizations to save a doomed theory."
+    ],
+    "everyday_example": "When your car won't start in freezing winter weather, checking whether the battery is dead before suspecting a rival sabotaged your ignition wire.",
+    "background_style": "sage",
+    "key_people": [
+      {
+        "name": "William of Ockham",
+        "role": "Franciscan Friar & Scholastic Theologian",
+        "era": "1287-1347",
+        "quote": "Plurality should not be posited without necessity."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "hanlons-razor",
+    "slug": "hanlons-razor",
+    "title": "Hanlon's Razor",
+    "type": "concept",
+    "hook": "WAS IT A CONSPIRACY, OR JUST ORDINARY CARELESSNESS?",
+    "short_description": "A heuristic stating that one should never attribute to malice what is adequately explained by carelessness.",
+    "detailed_description": "Humans are hypersensitive to perceived threats, frequently assuming that mistakes or oversights by friends, colleagues, or governments are deliberate, coordinated attacks against them. Hanlon's razor reminds us that incompetence, fatigue, distraction, and cognitive overload explain the vast majority of human errors. Recognizing this preserves mental energy and defuses unnecessary outrage.",
+    "origin_context": "Coined by Robert J. Hanlon in 1980 for a compilation book of Murphy's Law jokes.",
+    "core_principles": [
+      "Presumption of Human Fallibility: People are far more often tired and disorganized than scheming and malevolent.",
+      "Emotional Hygiene: Choosing understanding over perceived victimhood preserves social relationships.",
+      "Systemic Debugging: Fix communication failures and broken workflows rather than hunting for villainous scapegoats."
+    ],
+    "everyday_example": "When a friend fails to reply to your text message for two days, assuming they were overwhelmed with work and forgot, rather than deciding they secretly despise you.",
+    "background_style": "ocean",
+    "key_people": [
+      {
+        "name": "Robert J. Hanlon",
+        "role": "Author",
+        "era": "20th Century",
+        "quote": "Never attribute to malice that which is adequately explained by stupidity."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "panopticon",
+    "slug": "panopticon",
+    "title": "The Panopticon",
+    "type": "historical_idea",
+    "hook": "WHAT HAPPENS TO HUMAN CONSCIOUSNESS WHEN YOU MIGHT ALWAYS BE WATCHED?",
+    "short_description": "Jeremy Bentham's institutional design turned by Michel Foucault into a metaphor for modern surveillance society.",
+    "detailed_description": "The Panopticon is a circular prison with an inspection tower at its center. Backlit cells ring the perimeter. The guard in the tower can see every prisoner, but the prisoners can never see into the tower. Because inmates never know when the guard is looking, they must assume they are being watched at every second. Eventually, external physical force is replaced by internal self-policing; the inmate becomes their own prison guard.",
+    "origin_context": "Designed by Jeremy Bentham in 1791; analyzed by Michel Foucault in Discipline and Punish (1975).",
+    "core_principles": [
+      "Internalized Surveillance: The mere possibility of observation compels continuous behavioral conformity.",
+      "Disembodied Power: Power becomes invisible, automatic, and self-enforcing without needing physical shackles.",
+      "Digital Panopticism: Modern algorithms, data profiling, and social credit systems operationalize the panopticon at global scale."
+    ],
+    "everyday_example": "Slowing down to the exact speed limit when approaching a speed camera box, even though you have no idea whether an active camera is installed inside it today.",
+    "background_style": "burgundy",
+    "key_people": [
+      {
+        "name": "Michel Foucault",
+        "role": "French Poststructuralist Philosopher",
+        "era": "1926-1984",
+        "quote": "Visibility is a trap."
+      },
+      {
+        "name": "Jeremy Bentham",
+        "role": "English Philosopher & Jurist",
+        "era": "1748-1832",
+        "quote": "A new mode of obtaining power of mind over mind."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in historical idea worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "banality-of-evil",
+    "slug": "banality-of-evil",
+    "title": "The Banality of Evil",
+    "type": "concept",
+    "hook": "DOES TERRIFYING CRUELTY REQUIRE MONSTROUS HATRED, OR JUST BUREAUCRATIC THOUGHTLESSNESS?",
+    "short_description": "Hannah Arendt's unsettling insight into how ordinary, unthinking people participate in catastrophic atrocities.",
+    "detailed_description": "Covering the 1961 trial of Nazi bureaucrat Adolf Eichmann in Jerusalem, philosopher Hannah Arendt expected to encounter a demonic fanatic dripping with psychopathic hatred. Instead, she found an uninspired, polite, petty civil servant whose primary motivation was career advancement and following administrative guidelines. He committed unspeakable horrors simply because he never exercised the imaginative capacity to think from the standpoint of another human being.",
+    "origin_context": "Articulated in Hannah Arendt's 1963 report Eichmann in Jerusalem: A Report on the Banality of Evil.",
+    "core_principles": [
+      "Thoughtlessness as Moral Abdication: Relinquishing critical thinking to institutional authority enables atrocities.",
+      "The Bureaucratization of Violence: Dividing horrific systems into mundane administrative tasks shields individuals from moral responsibility.",
+      "The Importance of Socratic Conscience: The internal dialogue between self and conscience is humanity's sole barrier against tyranny."
+    ],
+    "everyday_example": "Corporate executives greenlighting a product defect that will harm consumers because \"the legal department said it falls within acceptable liability margins.\"",
+    "background_style": "stone",
+    "key_people": [
+      {
+        "name": "Hannah Arendt",
+        "role": "Political Theorist & Philosopher",
+        "era": "1906-1975",
+        "quote": "The sad truth is that most evil is done by people who never make up their minds to be good or evil."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "wu-wei",
+    "slug": "wu-wei",
+    "title": "Wu Wei (Effortless Action)",
+    "type": "philosophy",
+    "hook": "HOW CAN YOU ACCOMPLISH EVERYTHING BY NOT FORCING ANYTHING?",
+    "short_description": "The ancient Daoist art of acting in effortless alignment with the natural flow of the universe.",
+    "detailed_description": "Wu Wei does not mean lazy passivity or doing nothing; it means non-coercive action—acting without friction or contrived ego. Like water carving through a canyon not by violent assault, but by patiently yielding and flowing into empty crevices, a practitioner of Wu Wei acts at the exact right moment with minimal wasted effort, working with the grain of reality rather than pushing against it.",
+    "origin_context": "Pioneered in the Daodejing by Laozi and developed by Zhuangzi in 4th Century BC China.",
+    "core_principles": [
+      "Flow with the Dao: Resistance against nature's rhythm produces exhaustion; alignment produces effortless momentum.",
+      "The Power of Yielding: The softest things in the world overcome the hardest.",
+      "Spontaneous Mastery (Ziran): The highest skill looks effortless because personal ego has dissolved into the practice."
+    ],
+    "everyday_example": "A master tennis player or musician in the \"flow state\": they are not anxiously overthinking muscle movements; their body reacts fluidly and instinctively to the ball.",
+    "background_style": "ocean",
+    "key_people": [
+      {
+        "name": "Laozi",
+        "role": "Founder of Philosophical Daoism",
+        "era": "6th Century BC",
+        "quote": "Nature does not hurry, yet everything is accomplished."
+      },
+      {
+        "name": "Zhuangzi",
+        "role": "Daoist Master & Essayist",
+        "era": "369-286 BC",
+        "quote": "Flow with whatever is happening and let your mind be free."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in philosophy worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "butterfly-effect",
+    "slug": "butterfly-effect",
+    "title": "The Butterfly Effect",
+    "type": "scientific_idea",
+    "hook": "CAN THE FLAP OF A BUTTERFLY'S WINGS IN BRAZIL SET OFF A TORNADO IN TEXAS?",
+    "short_description": "The cornerstone of chaos theory showing sensitive dependence on initial conditions in deterministic systems.",
+    "detailed_description": "In 1961, meteorologist Edward Lorenz ran computer weather simulations. To save time, he restarted a run by entering an initial condition rounded to three decimal places (.506) instead of six (.506127). That microscopic one-part-in-ten-thousand difference transformed the simulation into a completely unrecognizable storm system. In complex non-linear systems, minuscule variations at the beginning cascade exponentially into vastly divergent outcomes.",
+    "origin_context": "Discovered by Edward Lorenz in 1961 at MIT.",
+    "core_principles": [
+      "Sensitive Dependence on Initial Conditions: Perfect prediction requires impossible infinite precision.",
+      "Deterministic Yet Unpredictable: Even systems without random chance can be fundamentally impossible to forecast.",
+      "Humility in Complex Systems: Economic, biological, and political ecosystems cannot be micromanaged without massive unintended consequences."
+    ],
+    "everyday_example": "Missing a morning train by 30 seconds, leading you to bump into an old acquaintance at a coffee shop who offers you the job that defines the rest of your career.",
+    "background_style": "terracotta",
+    "key_people": [
+      {
+        "name": "Edward Lorenz",
+        "role": "Meteorologist & Mathematician",
+        "era": "1917-2008",
+        "quote": "Chaos: When the present determines the future, but the approximate present does not approximately determine the future."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in scientific idea worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "parfit-teletransporter",
+    "slug": "parfit-teletransporter",
+    "title": "Parfit's Teletransporter Paradox",
+    "type": "thought_experiment",
+    "hook": "IF A TELEPORTER VAPORIZES YOU AND REBUILDS YOU ON MARS, DID YOU TRAVEL OR DID YOU DIE?",
+    "short_description": "Derek Parfit's mind-bending inquiry into personal identity and whether the \"self\" is an illusion.",
+    "detailed_description": "A futuristic teletransporter scans every atom of your body, records its exact quantum state, vaporizes your original body, and beams the blueprints to Mars, where a machine recreates you out of fresh atoms. The Mars replica has all your memories, scars, and personality, feeling as though it just blinked. Did you survive, or were you murdered on Earth while a brand-new twin woke up on Mars? What if the machine fails to vaporize the Earth body, leaving two identical copies claiming to be you?",
+    "origin_context": "Formulated by British philosopher Derek Parfit in Reasons and Persons (1984).",
+    "core_principles": [
+      "The Illusion of Continuous Self: We are bundles of shifting physical matter and psychological memories, not indivisible metaphysical souls.",
+      "Psychological Connectedness vs Identity: What matters in survival is the continuity of thoughts and values, not the specific physical vessel.",
+      "The Ship of Theseus of the Mind: If your cells are replaced every 7 years, you are already a living teletransporter paradox."
+    ],
+    "everyday_example": "Upgrading to a new phone and transferring every photo, message, and setting via cloud sync: the digital identity survives, but is the old phone's unique silicon presence gone?",
+    "background_style": "cosmic",
+    "key_people": [
+      {
+        "name": "Derek Parfit",
+        "role": "Oxford Moral Philosopher",
+        "era": "1942-2017",
+        "quote": "My death will break the more direct relations between my present experiences and future experiences, but it will not be the end of what matters."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in thought experiment worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "chestertons-fence",
+    "slug": "chestertons-fence",
+    "title": "Chesterton's Fence",
+    "type": "concept",
+    "hook": "BEFORE YOU TEAR DOWN A FENCE, DO YOU KNOW WHY IT WAS BUILT?",
+    "short_description": "A vital heuristic for reform: never destroy a rule or boundary until you understand its original purpose.",
+    "detailed_description": "Imagine you walk down a country road and find a gate or fence built across the path. The naive reformer says: \"I see no use for this fence; let us clear it away!\" The wiser reformer replies: \"If you cannot see the use of it, I certainly will not let you clear it away. Go away and think. When you come back and tell me what purpose it originally served, only then may I allow you to destroy it.\"",
+    "origin_context": "Introduced by English writer G.K. Chesterton in his 1929 book The Thing.",
+    "core_principles": [
+      "Hidden Systemic Functionality: Antiquated rules often exist to restrain unseen, catastrophic problems.",
+      "The Burden of Understanding: You earn the right to dismantle something only after you can articulate why someone erected it.",
+      "Second-Order Effects in Reform: Tearing down structural constraints without foresight invariably invites the wolves back in."
+    ],
+    "everyday_example": "Deleting a 50-line \"useless\" function in a legacy codebase because it seems redundant, only to discover it was preventing silent race-condition database corruptions at midnight.",
+    "background_style": "stone",
+    "key_people": [
+      {
+        "name": "G.K. Chesterton",
+        "role": "English Essayist & Philosopher",
+        "era": "1874-1936",
+        "quote": "Do not remove a fence until you know why it was put there."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "paradox-of-tolerance",
+    "slug": "paradox-of-tolerance",
+    "title": "The Paradox of Tolerance",
+    "type": "paradox",
+    "hook": "MUST A TOLERANT SOCIETY EXTEND TOLERANCE TO THOSE WHO WOULD DESTROY IT?",
+    "short_description": "Karl Popper's political paradox proving that unlimited tolerance leads directly to the extinction of tolerance.",
+    "detailed_description": "If a society extends unlimited tolerance to all viewpoints without boundary, its ability to remain tolerant will eventually be seized or destroyed by the intolerant. When intolerant movements refuse to engage in rational argument, answer reason with violence, and seek to eliminate free expression, a tolerant society possesses the moral right—and the existential duty—to refuse them tolerance in order to defend the open society itself.",
+    "origin_context": "Formulated by philosopher of science Karl Popper in The Open Society and Its Enemies (1945).",
+    "core_principles": [
+      "Self-Defeating Absolutes: Unconditional tolerance without defense commits suicide in the face of violent dogma.",
+      "The Boundary of Mutual Discourse: Tolerance is a reciprocal peace treaty, not an unconditional surrender to authoritarianism.",
+      "Preserving the Open Society: Suppression of intolerance is a last-resort defense strictly when rational dialogue is abandoned."
+    ],
+    "everyday_example": "A community discussion forum that values open speech deciding to ban users who dox, threaten physical harm, and sabotage the platform for everyone else.",
+    "background_style": "burgundy",
+    "key_people": [
+      {
+        "name": "Karl Popper",
+        "role": "Austrian-British Philosopher of Science",
+        "era": "1902-1994",
+        "quote": "Unlimited tolerance must lead to the disappearance of tolerance."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in paradox worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "map-is-not-territory",
+    "slug": "map-is-not-territory",
+    "title": "The Map is Not the Territory",
+    "type": "concept",
+    "hook": "ARE YOU EXPERIENCING REALITY, OR MERELY YOUR MENTAL MODEL OF IT?",
+    "short_description": "Alfred Korzybski's foundational insight that mental abstractions are always simplifications of raw reality.",
+    "detailed_description": "A map of Paris can show streets, landmarks, and subway stations, but you cannot breathe the air of the Seine or taste a warm croissant by licking the paper. Our beliefs, scientific models, economic graphs, and cognitive words are maps. When we confuse our mental maps with actual territory, we become dogmatically blind when reality diverges from our expectations.",
+    "origin_context": "Coined by Polish-American scientist and philosopher Alfred Korzybski in 1931.",
+    "core_principles": [
+      "Inherent Incompleteness of Models: A map that captured every atom of the territory would be as large as the territory and useless as a guide.",
+      "Semantic Confusion: Don't mistake financial wealth numbers on a screen for true human flourishing.",
+      "Continual Updating: When the map and the territory disagree, the territory is always right."
+    ],
+    "everyday_example": "Following GPS navigation into a lake because \"the screen said the road went straight through,\" ignoring the water splashing against your tires.",
+    "background_style": "sage",
+    "key_people": [
+      {
+        "name": "Alfred Korzybski",
+        "role": "Philosopher & General Semantics Founder",
+        "era": "1879-1950",
+        "quote": "The map is not the territory; the word is not the thing it represents."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "black-swan-theory",
+    "slug": "black-swan-theory",
+    "title": "The Black Swan Theory",
+    "type": "concept",
+    "hook": "HOW CAN THOUSANDS OF DAYS OF CONFIRMATION BE DESTROYED IN A SINGLE SECOND?",
+    "short_description": "Nassim Taleb's philosophy of rare, high-impact, retrospectively rationalized historical events.",
+    "detailed_description": "For centuries, Europeans observed millions of white swans and concluded that all swans must be white. In 1697, Dutch explorers arrived in Western Australia and spotted a single black swan, instantly shattering an empirical consensus held for thousands of years. Black Swan events (the 2008 financial crash, the rise of the internet, global pandemics) are statistical outliers of immense impact that humans foolishly try to explain away as predictable in hindsight.",
+    "origin_context": "Developed by risk analyst and epistemologist Nassim Nicholas Taleb in his 2007 book The Black Swan.",
+    "core_principles": [
+      "The Asymmetry of Evidence: Ten thousand white swans do not prove the rule; a single black swan disproves it.",
+      "Fragility in the Tails: Standard Gaussian bell curves blind institutions to massive tail risks.",
+      "Preparation over Prediction: You cannot predict the exact black swan; you must make your life and systems robust to volatility."
+    ],
+    "everyday_example": "A turkey fed by a farmer every single day for 1,000 consecutive days: each day increases the turkey's confidence that the farmer loves it, until the day before Thanksgiving.",
+    "background_style": "stone",
+    "key_people": [
+      {
+        "name": "Nassim Nicholas Taleb",
+        "role": "Mathematical Risk Essayist",
+        "era": "1960-present",
+        "quote": "We do not learn that we do not learn."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "antifragility",
+    "slug": "antifragility",
+    "title": "Antifragility",
+    "type": "concept",
+    "hook": "WHAT IS THE EXACT OPPOSITE OF FRAGILE?",
+    "short_description": "Systems and organisms that do not merely resist shock, but actively grow stronger from stressors and volatility.",
+    "detailed_description": "The opposite of fragile is not robust. A fragile wine glass shatters when dropped. A robust rock survives being dropped, but remains unchanged. An antifragile entity—like human muscle, biological evolution, or a decentralized open market—requires stressors, minor shocks, and micro-failures to strengthen its defenses and thrive. Shielding systems from all stress makes them hyper-fragile to catastrophic collapse.",
+    "origin_context": "Introduced by Nassim Nicholas Taleb in Antifragile: Things That Gain from Disorder (2012).",
+    "core_principles": [
+      "Gains from Disorder: Antifragile systems have more upside than downside from volatility.",
+      "The Danger of Iatrogenics: Well-intentioned micromanagers trying to eliminate all small shocks create mega-crises.",
+      "Hormesis: Mild doses of stressors (exercise, cold exposure, cognitive challenge) stimulate systemic biological vitality."
+    ],
+    "everyday_example": "Lifting heavy weights: you intentionally inflict microscopic tears in muscle tissue, prompting your body to rebuild the fibers thicker and stronger than before.",
+    "background_style": "terracotta",
+    "key_people": [
+      {
+        "name": "Nassim Nicholas Taleb",
+        "role": "Philosopher of Uncertainty",
+        "era": "1960-present",
+        "quote": "Antifragility is beyond resilience or robustness. The resilient resists shocks and stays the same; the antifragile gets better."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in concept worth exploring.",
+    "status": "published"
+  },
+  {
+    "id": "will-to-meaning",
+    "slug": "will-to-meaning",
+    "title": "The Will to Meaning & Logotherapy",
+    "type": "philosophy",
+    "hook": "CAN FINDING A PURPOSE SUSTAIN YOU THROUGH INCONCEIVABLE SUFFERING?",
+    "short_description": "Viktor Frankl's existential psychiatry born in the death camps of the Holocaust.",
+    "detailed_description": "While Freud posited the will to pleasure and Adler the will to power, psychiatrist Viktor Frankl survived Auschwitz and Dachau by discovering the primary human drive: the will to meaning. Humans can endure unbearable physical deprivation, grief, and torture if they believe their suffering serves a purpose or that someone or something waits for their survival. When stripped of everything, our final freedom is our choice of attitude.",
+    "origin_context": "Documented by Viktor Frankl in Man's Search for Meaning (1946).",
+    "core_principles": [
+      "The Ultimate Human Freedom: Everything can be taken from a man but one thing: to choose one's attitude in any given set of circumstances.",
+      "Suffering Ceases to be Suffering: The moment it finds a meaning, such as the meaning of a sacrifice.",
+      "Responsibility to Life: Stop asking what you expect from life; ask what life expects from you."
+    ],
+    "everyday_example": "A parent working two exhausting minimum-wage jobs with a joyful heart because every dollar directly funds their child's college education.",
+    "background_style": "rose",
+    "key_people": [
+      {
+        "name": "Viktor Frankl",
+        "role": "Austrian Neurologist & Psychiatrist",
+        "era": "1905-1997",
+        "quote": "Those who have a 'why' to live, can bear with almost any 'how'."
+      }
+    ],
+    "related_discoveries": [],
+    "contrasting_discoveries": [],
+    "why_reason": "A foundational inquiry in philosophy worth exploring.",
+    "status": "published"
+  }
+]
